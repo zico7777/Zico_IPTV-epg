@@ -121,10 +121,10 @@ http://latinostream.xyz/live/USm9Dmft32/AwfRDr5VeB/769178.m3u8
 http://go.iptvhn.net:25461/7243/72432023/1297
 
 #EXTINF:-1 tvg-id="Universal Premier" tvg-name="UNIVERSAL PREMIER" tvg-logo="https://i.ibb.co/S4F6tDcj/universal-premiere-seeklogo.png" group-title="Peliculas y Series" tvg-group="Peliculas y Series",UNIVERSAL PREMIER
-http://redworld.pro:8880/marcos6@72639/81266785849/414525
+http://go.iptvhn.net:25461/7243/72432023/3374
 
-#EXTINF:-1 tvg-id="Universal Cinema" tvg-name="UNIVERSAL CINEMA" tvg-logo="https://i.ibb.co/FLHk8mXz/universal-comedy.png" group-title="Peliculas y Series" tvg-group="Peliculas y Series",UNIVERSAL COMEDY
-http://mallorca.plus:80/live/Rafa2409berri/yBHxTaMwCT/90078.m3u8
+#EXTINF:-1 tvg-id="Universal Comedy" tvg-name="UNIVERSAL COMEDY" tvg-logo="https://i.ibb.co/FLHk8mXz/universal-comedy.png" group-title="Peliculas y Series" tvg-group="Peliculas y Series",UNIVERSAL COMEDY
+http://go.iptvhn.net:25461/7243/72432023/3372
 
 #EXTINF:-1 tvg-id="Studio Universal" tvg-name="STUDIO UNIVERSAL" tvg-logo="https://i.ibb.co/pBfZ1jBR/universal-studios-pictures-4518.png" group-title="Peliculas y Series" tvg-group="Peliculas y Series",STUDIO UNIVERSAL
 http://go.iptvhn.net:25461/7243/72432023/1295
@@ -139,10 +139,10 @@ http://go.iptvhn.net:25461/7243/72432023/1299
 http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/769430.m3u8
 
 #EXTINF:-1 tvg-id="Space" tvg-name="SPACE" tvg-logo="https://i.ibb.co/svH6XHsy/Space-2008.jpg" group-title="Peliculas y Series" tvg-group="Peliculas y Series",SPACE
-http://redworld.pro:8880/marcos6@72639/81266785849/414500
+http://go.iptvhn.net:25461/7243/72432023/3360
 
 #EXTINF:-1 tvg-id="Sony" tvg-name="SONY CHANNEL" tvg-logo="https://i.ibb.co/7JYwxpgZ/Sony-Channel-2019.jpg" group-title="Peliculas y Series" tvg-group="Peliculas y Series",SONY CHANNEL
-http://mallorca.plus:80/live/Rafa2409berri/yBHxTaMwCT/46176.m3u8
+http://go.iptvhn.net:25461/7243/72432023/1951
 
 #EXTINF:-1 tvg-id="Canal.Warner.TV.(Costa.Rica).cr" tvg-name="WARNER" tvg-logo="https://i.ibb.co/6cWZqQ8h/Warner-Bros-Pictures-2023-Print-color.jpg" group-title="Peliculas y Series" tvg-group="Peliculas y Series",WARNER
 http://redworld.pro:8880/marcos6@72639/81266785849/414485
