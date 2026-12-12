@@ -169,7 +169,7 @@
     <display-name>STUDIO UNIVERSAL</display-name>
     <icon src="https://i.ibb.co/pBfZ1jBR/universal-studios-pictures-4518.png" />
   </channel>
-  <channel id="Canal.Lifetime.(México).mx">
+  <channel id="Canal.Lifetime.(Costa.Rica).cr">
     <display-name>LIFETIME</display-name>
     <icon src="https://i.ibb.co/ZpFShpjr/Lifetime-2020.jpg" />
   </channel>
@@ -1653,190 +1653,6 @@
   </programme>
   <programme start="20261213180000 -0600" stop="20261213200000 -0600" channel="Canal.TyC.Sports.ar">
     <title lang="es">Sportia</title>
-  </programme>
-  <programme start="20261211012000 -0600" stop="20261211030000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Como enamorarse en Navidad</title>
-  </programme>
-  <programme start="20261211030000 -0600" stop="20261211043000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Santa Casamentero</title>
-  </programme>
-  <programme start="20261211043000 -0600" stop="20261211060000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Navidad en el lejano oeste</title>
-  </programme>
-  <programme start="20261211060000 -0600" stop="20261211074000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Había una vez en Navidad</title>
-  </programme>
-  <programme start="20261211074000 -0600" stop="20261211092000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Como enamorarse en Navidad</title>
-  </programme>
-  <programme start="20261211092000 -0600" stop="20261211102000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Amor en navidad</title>
-    <episode-num system="onscreen">S3 E1</episode-num>
-  </programme>
-  <programme start="20261211102000 -0600" stop="20261211120000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Hotel Navidad</title>
-  </programme>
-  <programme start="20261211120000 -0600" stop="20261211134000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Santa Casamentero</title>
-  </programme>
-  <programme start="20261211134000 -0600" stop="20261211152000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Navidad en el lejano oeste</title>
-  </programme>
-  <programme start="20261211152000 -0600" stop="20261211170000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Reservación para navidad</title>
-  </programme>
-  <programme start="20261211170000 -0600" stop="20261211184000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">La estafa de Santa</title>
-  </programme>
-  <programme start="20261211184000 -0600" stop="20261211202000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Cuatro Navidades y Un Amor</title>
-  </programme>
-  <programme start="20261211202000 -0600" stop="20261211220000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">El desfile de navidad</title>
-  </programme>
-  <programme start="20261211220000 -0600" stop="20261211234000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">El reemplazante de Santa</title>
-  </programme>
-  <programme start="20261211234000 -0600" stop="20261212012000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Navidad con mi ex</title>
-  </programme>
-  <programme start="20261212012000 -0600" stop="20261212030000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Un cuento de Navidad Country</title>
-  </programme>
-  <programme start="20261212030000 -0600" stop="20261212043500 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">El desfile de navidad</title>
-  </programme>
-  <programme start="20261212043500 -0600" stop="20261212060000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">El reemplazante de Santa</title>
-  </programme>
-  <programme start="20261212060000 -0600" stop="20261212074000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">La estafa de Santa</title>
-  </programme>
-  <programme start="20261212074000 -0600" stop="20261212092000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Cuatro Navidades y Un Amor</title>
-  </programme>
-  <programme start="20261212092000 -0600" stop="20261212110000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Navidad con mi ex</title>
-  </programme>
-  <programme start="20261212110000 -0600" stop="20261212124000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">El reemplazante de Santa</title>
-  </programme>
-  <programme start="20261212124000 -0600" stop="20261212134000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Amor en navidad</title>
-    <episode-num system="onscreen">S2 E2</episode-num>
-  </programme>
-  <programme start="20261212134000 -0600" stop="20261212152000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">La cita perfecta en Navidad</title>
-  </programme>
-  <programme start="20261212152000 -0600" stop="20261212170000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">El desfile de navidad</title>
-  </programme>
-  <programme start="20261212170000 -0600" stop="20261212184000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Navidad, Compañía Anónima</title>
-  </programme>
-  <programme start="20261212184000 -0600" stop="20261212202000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Reservación para navidad</title>
-  </programme>
-  <programme start="20261212202000 -0600" stop="20261212220000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Navidad en el chalet</title>
-  </programme>
-  <programme start="20261212220000 -0600" stop="20261212234000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Mi dulce Navidad</title>
-  </programme>
-  <programme start="20261212234000 -0600" stop="20261213012000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Navidad en el lejano oeste</title>
-  </programme>
-  <programme start="20261213012000 -0600" stop="20261213030000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Una Navidad Inesperada</title>
-  </programme>
-  <programme start="20261213030000 -0600" stop="20261213043000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Mi dulce Navidad</title>
-  </programme>
-  <programme start="20261213043000 -0600" stop="20261213060000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Navidad en el lejano oeste</title>
-  </programme>
-  <programme start="20261213060000 -0600" stop="20261213074000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Navidad, Compañía Anónima</title>
-  </programme>
-  <programme start="20261213074000 -0600" stop="20261213092000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Reservación para navidad</title>
-  </programme>
-  <programme start="20261213092000 -0600" stop="20261213110000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Navidad en el chalet</title>
-  </programme>
-  <programme start="20261213110000 -0600" stop="20261213124000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Una Navidad Inesperada</title>
-  </programme>
-  <programme start="20261213124000 -0600" stop="20261213134000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Amor en navidad</title>
-    <episode-num system="onscreen">S1 E2</episode-num>
-  </programme>
-  <programme start="20261213134000 -0600" stop="20261213152000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">El vuelo antes de Navidad</title>
-  </programme>
-  <programme start="20261213152000 -0600" stop="20261213170000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Navidad en el lejano oeste</title>
-  </programme>
-  <programme start="20261213170000 -0600" stop="20261213184000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Una acción para navidad</title>
-  </programme>
-  <programme start="20261213184000 -0600" stop="20261213202000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Mi dulce Navidad</title>
-  </programme>
-  <programme start="20261213202000 -0600" stop="20261213220000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Una real navidad Corgi</title>
-  </programme>
-  <programme start="20261213220000 -0600" stop="20261213234000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Una feliz navidad real</title>
-  </programme>
-  <programme start="20261213234000 -0600" stop="20261214012000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Un príncipe para la navidad</title>
-  </programme>
-  <programme start="20261214012000 -0600" stop="20261214025000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Buscando a La Señora Claus</title>
-  </programme>
-  <programme start="20261214025000 -0600" stop="20261214042500 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Una feliz navidad real</title>
-  </programme>
-  <programme start="20261214042500 -0600" stop="20261214060000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Un príncipe para la navidad</title>
-  </programme>
-  <programme start="20261214060000 -0600" stop="20261214074000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Una acción para navidad</title>
-  </programme>
-  <programme start="20261214074000 -0600" stop="20261214092000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">El vuelo antes de Navidad</title>
-  </programme>
-  <programme start="20261214092000 -0600" stop="20261214102000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Amor en navidad</title>
-    <episode-num system="onscreen">S3 E2</episode-num>
-  </programme>
-  <programme start="20261214102000 -0600" stop="20261214120000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Una real navidad Corgi</title>
-  </programme>
-  <programme start="20261214120000 -0600" stop="20261214134000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Un príncipe para la navidad</title>
-  </programme>
-  <programme start="20261214134000 -0600" stop="20261214152000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Navidad en Santa Fe</title>
-  </programme>
-  <programme start="20261214152000 -0600" stop="20261214170000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Buscando a La Señora Claus</title>
-  </programme>
-  <programme start="20261214170000 -0600" stop="20261214184000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Concurso de Navidad</title>
-  </programme>
-  <programme start="20261214184000 -0600" stop="20261214202000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Una feliz navidad real</title>
-  </programme>
-  <programme start="20261214202000 -0600" stop="20261214220000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Luz, cámara, navidad!</title>
-  </programme>
-  <programme start="20261214220000 -0600" stop="20261214234000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Un reencuentro navideño</title>
-  </programme>
-  <programme start="20261214234000 -0600" stop="20261215012000 -0600" channel="Canal.Lifetime.(México).mx">
-    <title lang="es">Aviones, trenes y árboles de</title>
   </programme>
   <programme start="20261211000200 -0600" stop="20261211022400 -0600" channel="Canal.Cinecanal.(México).mx">
     <title lang="es">Prometeo</title>
@@ -14164,6 +13980,155 @@
     <title lang="es">Vanderpump Rules</title>
     <sub-title lang="es">SUR de la frontera</sub-title>
   </programme>
+  <programme start="20261211010000 -0600" stop="20261211023000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Santa Casamentero</title>
+  </programme>
+  <programme start="20261211023000 -0600" stop="20261211040000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">A Wild West Christmas</title>
+  </programme>
+  <programme start="20261211040000 -0600" stop="20261211050000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Amor en navidad</title>
+    <sub-title lang="es">El sabor de la Navidad</sub-title>
+  </programme>
+  <programme start="20261211050000 -0600" stop="20261211060000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Amor en navidad</title>
+    <sub-title lang="es">Intercambio navideño</sub-title>
+  </programme>
+  <programme start="20261211060000 -0600" stop="20261211070000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Infomerciales</title>
+  </programme>
+  <programme start="20261211070000 -0600" stop="20261211080000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Infomerciales</title>
+  </programme>
+  <programme start="20261211080000 -0600" stop="20261211093000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Como enamorarse en Navidad</title>
+  </programme>
+  <programme start="20261211093000 -0600" stop="20261211110000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">A Wild West Christmas</title>
+  </programme>
+  <programme start="20261211110000 -0600" stop="20261211120000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Amor en navidad</title>
+    <sub-title lang="es">El sabor de la Navidad</sub-title>
+  </programme>
+  <programme start="20261211120000 -0600" stop="20261211133000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Santa Casamentero</title>
+  </programme>
+  <programme start="20261211133000 -0600" stop="20261211150000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Reservación para navidad</title>
+  </programme>
+  <programme start="20261211150000 -0600" stop="20261211164000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">La estafa de Santa</title>
+  </programme>
+  <programme start="20261211164000 -0600" stop="20261211182000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Cuatro Navidades y Un Amor</title>
+  </programme>
+  <programme start="20261211182000 -0600" stop="20261211200000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">El desfile de navidad</title>
+  </programme>
+  <programme start="20261211200000 -0600" stop="20261211214000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">El reemplazante de Santa</title>
+  </programme>
+  <programme start="20261211214000 -0600" stop="20261211232000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Navidad con mi ex</title>
+  </programme>
+  <programme start="20261211232000 -0600" stop="20261212010000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Un cuento de Navidad Country</title>
+  </programme>
+  <programme start="20261212010000 -0600" stop="20261212023500 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">El desfile de navidad</title>
+  </programme>
+  <programme start="20261212023500 -0600" stop="20261212040000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">El reemplazante de Santa</title>
+  </programme>
+  <programme start="20261212040000 -0600" stop="20261212050000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Amor en navidad</title>
+    <sub-title lang="es">Novios por Navidad</sub-title>
+  </programme>
+  <programme start="20261212050000 -0600" stop="20261212060000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Un dulce amor para Navidad</title>
+  </programme>
+  <programme start="20261212060000 -0600" stop="20261212070000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Infomerciales</title>
+  </programme>
+  <programme start="20261212070000 -0600" stop="20261212080000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Infomerciales</title>
+  </programme>
+  <programme start="20261212080000 -0600" stop="20261212093000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">La estafa de Santa</title>
+  </programme>
+  <programme start="20261212093000 -0600" stop="20261212110000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Cuatro Navidades y Un Amor</title>
+  </programme>
+  <programme start="20261212110000 -0600" stop="20261212120000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Amor en navidad</title>
+    <sub-title lang="es">Novios por Navidad</sub-title>
+  </programme>
+  <programme start="20261212120000 -0600" stop="20261212133000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">La cita perfecta en Navidad</title>
+  </programme>
+  <programme start="20261212133000 -0600" stop="20261212150000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">El desfile de navidad</title>
+  </programme>
+  <programme start="20261212150000 -0600" stop="20261212164000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Navidad, Compañía Anónima</title>
+  </programme>
+  <programme start="20261212164000 -0600" stop="20261212182000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Reservación para navidad</title>
+  </programme>
+  <programme start="20261212182000 -0600" stop="20261212200000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Navidad en el chalet</title>
+  </programme>
+  <programme start="20261212200000 -0600" stop="20261212214000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Mi dulce Navidad</title>
+  </programme>
+  <programme start="20261212214000 -0600" stop="20261212232000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">A Wild West Christmas</title>
+  </programme>
+  <programme start="20261212232000 -0600" stop="20261213010000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Una Navidad Inesperada</title>
+  </programme>
+  <programme start="20261213010000 -0600" stop="20261213023000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Mi dulce Navidad</title>
+  </programme>
+  <programme start="20261213023000 -0600" stop="20261213040000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">El vuelo antes de Navidad</title>
+  </programme>
+  <programme start="20261213040000 -0600" stop="20261213050000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Amor en navidad</title>
+    <sub-title lang="es">Una Navidad para recordar</sub-title>
+  </programme>
+  <programme start="20261213050000 -0600" stop="20261213060000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Amor en navidad</title>
+    <sub-title lang="es">La mejor Navidad</sub-title>
+  </programme>
+  <programme start="20261213060000 -0600" stop="20261213070000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Infomerciales</title>
+  </programme>
+  <programme start="20261213070000 -0600" stop="20261213080000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Infomerciales</title>
+  </programme>
+  <programme start="20261213080000 -0600" stop="20261213093000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Navidad, Compañía Anónima</title>
+  </programme>
+  <programme start="20261213093000 -0600" stop="20261213110000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Reservación para navidad</title>
+  </programme>
+  <programme start="20261213110000 -0600" stop="20261213120000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Amor en navidad</title>
+    <sub-title lang="es">Una Navidad para recordar</sub-title>
+  </programme>
+  <programme start="20261213120000 -0600" stop="20261213133000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">El vuelo antes de Navidad</title>
+  </programme>
+  <programme start="20261213133000 -0600" stop="20261213150000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">A Wild West Christmas</title>
+  </programme>
+  <programme start="20261213150000 -0600" stop="20261213164000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Una acción para navidad</title>
+  </programme>
+  <programme start="20261213164000 -0600" stop="20261213182000 -0600" channel="Canal.Lifetime.(Costa.Rica).cr">
+    <title lang="es">Mi dulce Navidad</title>
+  </programme>
   <programme start="20261211011400 -0600" stop="20261211024500 -0600" channel="Canal.TLC.(Costa.Rica).cr">
     <title lang="es">Todo en 90 días..</title>
     <sub-title lang="es">Partida anticipada</sub-title>
@@ -24879,106 +24844,6 @@
     <title>UEL &amp; UECL Magazine</title>
     <desc>A round-up of all the latest action and stories from the UEFA Europa League and Conference League.</desc>
   </programme>
-  <programme start="20261210010000 +0000" stop="20261210030000 +0000" channel="beINSPORTS1.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
-  </programme>
-  <programme start="20261210030000 +0000" stop="20261210050000 +0000" channel="beINSPORTS1.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
-  </programme>
-  <programme start="20261210050000 +0000" stop="20261210070000 +0000" channel="beINSPORTS1.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
-  </programme>
-  <programme start="20261210070000 +0000" stop="20261210090000 +0000" channel="beINSPORTS1.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
-  </programme>
-  <programme start="20261210090000 +0000" stop="20261210110000 +0000" channel="beINSPORTS1.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
-  </programme>
-  <programme start="20261210110000 +0000" stop="20261210130000 +0000" channel="beINSPORTS1.fr">
-    <title>Football : Süper Lig</title>
-    <desc>Basaksehir v FenerbahceRetransmission d'un match du championnat de Turquie de football, appelé Süper Lig.</desc>
-  </programme>
-  <programme start="20261210130000 +0000" stop="20261210143000 +0000" channel="beINSPORTS1.fr">
-    <title>Handball : Euro féminin</title>
-    <desc>Ukraine v FranceLa 3e journée du groupe E de cet Euro féminin oppose l'Ukraine à la France. Les Françaises de Sarah Bouktit partent largement favorites de ce duel, face à une sélection qui s'est difficilement qualifiée pour la compétition, et dont le meilleur classement remonte à 2003 avec une 4e place.</desc>
-  </programme>
-  <programme start="20261210143000 +0000" stop="20261210144500 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261210144500 +0000" stop="20261210163000 +0000" channel="beINSPORTS1.fr">
-    <title>Handball : Euro féminin</title>
-    <desc>Suisse v RoumanieRetransmission de matchs de l'Euro féminin de handball.</desc>
-  </programme>
-  <programme start="20261210163000 +0000" stop="20261210181500 +0000" channel="beINSPORTS1.fr">
-    <title>Handball : Euro féminin</title>
-    <desc>Tour principalRetransmission de matchs de l'Euro féminin de handball.</desc>
-  </programme>
-  <programme start="20261210181500 +0000" stop="20261210183000 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261210183000 +0000" stop="20261210184500 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261210184500 +0000" stop="20261210193000 +0000" channel="beINSPORTS1.fr">
-    <title>NFL Extra</title>
-    <desc>NFL Extra.</desc>
-  </programme>
-  <programme start="20261210193000 +0000" stop="20261210194500 +0000" channel="beINSPORTS1.fr">
-    <title>Handball : avant-match</title>
-    <desc>Handball : avant-match.</desc>
-  </programme>
-  <programme start="20261210194500 +0000" stop="20261210214500 +0000" channel="beINSPORTS1.fr">
-    <title>Handball : Ligue des champions</title>
-    <desc>Paris-SG v VeszpremDans le cadre de la 4e journée de la Ligue des champions, le Paris-SG affronte les Hongrois de Veszprem, dans son enceinte du stade Pierre-de-Coubertin. Avec un Elohim Prandi en pleine forme, les Parisiens comptent sur leur public pour remporter une victoire importante face à un concurrent au titre.</desc>
-  </programme>
-  <programme start="20261210214500 +0000" stop="20261210233000 +0000" channel="beINSPORTS1.fr">
-    <title>Basket-ball : NCAA</title>
-    <desc>Houston v AlabamaDiffusion d'un match de NCAA, le championnat universitaire américain de Basket-ball.</desc>
-  </programme>
-  <programme start="20261210233000 +0000" stop="20261211003000 +0000" channel="beINSPORTS1.fr">
-    <title>A point</title>
-    <desc>Retour sur la carrière de l'ancien international de rugby Mathieu Bastareaud, avec des reportages, des confessions et surtout des discussions animées.</desc>
-  </programme>
-  <programme start="20261211003000 +0000" stop="20261211031500 +0000" channel="beINSPORTS1.fr">
-    <title>Basket-ball : NBA</title>
-    <desc>Miami Heat v Cleveland CavaliersDiffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
-  </programme>
-  <programme start="20261211031500 +0000" stop="20261211033000 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261211033000 +0000" stop="20261211040000 +0000" channel="beINSPORTS1.fr">
-    <title>Raid des Alizées</title>
-    <desc>Au-delà de la compétition 100% féminine et solidaire, ce raid est une occasion exceptionnelle de découvrir la beauté de la Martinique sous un autre angle.</desc>
-  </programme>
-  <programme start="20261211040000 +0000" stop="20261211050000 +0000" channel="beINSPORTS1.fr">
-    <title>Pourquoi moi ?</title>
-    <desc>Ce documentaire permet de comprendre la mentalité des plus grands champions. Comment fonctionne leur cerveau ? Comment leur mental est-il façonné ?</desc>
-  </programme>
-  <programme start="20261211050000 +0000" stop="20261211070000 +0000" channel="beINSPORTS1.fr">
-    <title>Football : Süper Lig</title>
-    <desc>Galatasaray v RizesporRetransmission d'un match du championnat de Turquie de football, appelé Süper Lig.</desc>
-  </programme>
-  <programme start="20261211070000 +0000" stop="20261211073000 +0000" channel="beINSPORTS1.fr">
-    <title>Made in England</title>
-    <desc>Made in England.</desc>
-  </programme>
-  <programme start="20261211073000 +0000" stop="20261211074500 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261211074500 +0000" stop="20261211094500 +0000" channel="beINSPORTS1.fr">
-    <title>Basket-ball : Euroligue masculine</title>
-    <desc>Paris Basketball v Real MadridA suivre des matchs de la prestigieuse EuroLigue de basket-ball, officiellement appelée EuroLeague.</desc>
-  </programme>
   <programme start="20261211094500 +0000" stop="20261211114500 +0000" channel="beINSPORTS1.fr">
     <title>Basket-ball : NBA</title>
     <desc>Miami Heat v Cleveland CavaliersDiffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
@@ -24987,85 +24852,65 @@
     <title>NBA Extra</title>
     <desc>NBA Extra.</desc>
   </programme>
-  <programme start="20261211123000 +0000" stop="20261211133000 +0000" channel="beINSPORTS1.fr">
-    <title>A point</title>
-    <desc>Retour sur la carrière de l'ancien international de rugby Mathieu Bastareaud, avec des reportages, des confessions et surtout des discussions animées.</desc>
-  </programme>
-  <programme start="20261211133000 +0000" stop="20261211140000 +0000" channel="beINSPORTS1.fr">
-    <title>Salon VIP</title>
-    <desc>Salon VIP.</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211141500 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261211141500 +0000" stop="20261211143000 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261211143000 +0000" stop="20261211161500 +0000" channel="beINSPORTS1.fr">
+  <programme start="20261211123000 +0000" stop="20261211140000 +0000" channel="beINSPORTS1.fr">
     <title>Handball : Euro féminin</title>
-    <desc>Tour principalRetransmission de matchs de l'Euro féminin de handball.</desc>
+    <desc>Ukraine v FranceLa 3e journée du groupe E de cet Euro féminin oppose l'Ukraine à la France. Les Françaises de Sarah Bouktit partent largement favorites de ce duel, face à une sélection qui s'est difficilement qualifiée pour la compétition, et dont le meilleur classement remonte à 2003 avec une 4e place.</desc>
   </programme>
-  <programme start="20261211161500 +0000" stop="20261211163000 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
+  <programme start="20261211140000 +0000" stop="20261211153000 +0000" channel="beINSPORTS1.fr">
+    <title>Handball : Euro féminin</title>
+    <desc>Danemark v RoumanieRetransmission de matchs de l'Euro féminin de handball.</desc>
   </programme>
-  <programme start="20261211163000 +0000" stop="20261211164500 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261211164500 +0000" stop="20261211170000 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
+  <programme start="20261211153000 +0000" stop="20261211170000 +0000" channel="beINSPORTS1.fr">
+    <title>Handball : Euro féminin</title>
+    <desc>Iles Féroé v PologneRetransmission de matchs de l'Euro féminin de handball.</desc>
   </programme>
   <programme start="20261211170000 +0000" stop="20261211184500 +0000" channel="beINSPORTS1.fr">
     <title>Handball : Euro féminin</title>
     <desc>Tour principalRetransmission de matchs de l'Euro féminin de handball.</desc>
   </programme>
-  <programme start="20261211184500 +0000" stop="20261211190000 +0000" channel="beINSPORTS1.fr">
+  <programme start="20261211184500 +0000" stop="20261211193000 +0000" channel="beINSPORTS1.fr">
+    <title>Handball : avant-match</title>
+    <desc>Handball : avant-match.</desc>
+  </programme>
+  <programme start="20261211193000 +0000" stop="20261211211500 +0000" channel="beINSPORTS1.fr">
+    <title>Handball : Euro féminin</title>
+    <desc>Pays-Bas v FranceAvec trois victoires en autant de rencontres dans le groupe E, les Françaises se sont brillamment qualifiées pour le tour principal de cet Euro féminin. Elles entament cette seconde phase face aux Pays-Bas, qui ont déjà connu la défaite au tour précédent.</desc>
+  </programme>
+  <programme start="20261211211500 +0000" stop="20261211213000 +0000" channel="beINSPORTS1.fr">
+    <title>Handball : après-match</title>
+    <desc>Handball : après-match.</desc>
+  </programme>
+  <programme start="20261211213000 +0000" stop="20261211214500 +0000" channel="beINSPORTS1.fr">
     <title>Ça se passe sur beIN SPORTS</title>
     <desc>Ça se passe sur beIN SPORTS.</desc>
   </programme>
-  <programme start="20261211190000 +0000" stop="20261211193000 +0000" channel="beINSPORTS1.fr">
-    <title>Champions Cup</title>
-    <desc>Champions Cup.</desc>
-  </programme>
-  <programme start="20261211193000 +0000" stop="20261211200000 +0000" channel="beINSPORTS1.fr">
-    <title>Rugby Pack</title>
-    <desc>Rugby Pack.</desc>
-  </programme>
-  <programme start="20261211200000 +0000" stop="20261211220000 +0000" channel="beINSPORTS1.fr">
-    <title>Rugby : Champions Cup</title>
-    <desc>Stade Français Paris v NorthamptonSévèrement battus par les Bulls lors de la 1re journée de Champions Cup, les Parisiens reçoivent les Anglais de Northampton. Louis Carbonel et les siens se doivent de remporter cette rencontre devant leur public s'ils souhaitent avoir une chance de se qualifier au prochain tour.</desc>
-  </programme>
-  <programme start="20261211220000 +0000" stop="20261211221500 +0000" channel="beINSPORTS1.fr">
-    <title>Rugby Pack</title>
-    <desc>Rugby Pack.</desc>
-  </programme>
-  <programme start="20261211221500 +0000" stop="20261211224500 +0000" channel="beINSPORTS1.fr">
-    <title>Afrique du Sud : Le rugby dans la peau</title>
-    <desc>Coup de projecteur sur l'histoire et le développement du rugby en Afrique du Sud, une nation qui porte haut ses couleurs sur les terrains du monde entier.</desc>
-  </programme>
-  <programme start="20261211224500 +0000" stop="20261211230000 +0000" channel="beINSPORTS1.fr">
+  <programme start="20261211214500 +0000" stop="20261211220000 +0000" channel="beINSPORTS1.fr">
     <title>Ça se passe sur beIN SPORTS</title>
     <desc>Ça se passe sur beIN SPORTS.</desc>
   </programme>
-  <programme start="20261211230000 +0000" stop="20261212013000 +0000" channel="beINSPORTS1.fr">
+  <programme start="20261211220000 +0000" stop="20261212000000 +0000" channel="beINSPORTS1.fr">
+    <title>Basket-ball : Euroligue masculine</title>
+    <desc>Panathinaïkos v OlympiakosA suivre des matchs de la prestigieuse EuroLigue de basket-ball, officiellement appelée EuroLeague.</desc>
+  </programme>
+  <programme start="20261212000000 +0000" stop="20261212004500 +0000" channel="beINSPORTS1.fr">
+    <title>NFL Extra</title>
+    <desc>NFL Extra.</desc>
+  </programme>
+  <programme start="20261212004500 +0000" stop="20261212031500 +0000" channel="beINSPORTS1.fr">
     <title>Football américain : NFL</title>
     <desc>New England Patriots v Minnesota VikingDiffusion d'un match de la NFL (National Football League).</desc>
   </programme>
-  <programme start="20261212013000 +0000" stop="20261212021500 +0000" channel="beINSPORTS1.fr">
+  <programme start="20261212031500 +0000" stop="20261212040000 +0000" channel="beINSPORTS1.fr">
     <title>Au-delà des sommets</title>
     <desc>Pendant un an, focus sur l'équipe de France de para ski alpin dans sa préparation intense pour les Jeux paralympiques de Milan‑Cortina.</desc>
   </programme>
-  <programme start="20261212021500 +0000" stop="20261212024500 +0000" channel="beINSPORTS1.fr">
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="beINSPORTS1.fr">
     <title>Michael Olise, When the Game Speaks</title>
     <desc>Un portrait intimiste de Michael Olise, international français et joueur du Bayern Munich. À travers ce documentaire, il est possible de découvrir l'homme derrière le footballeur : sa personnalité, son parcours et son rapport au jeu. Olise incarne une nouvelle génération de talents du football européen.</desc>
   </programme>
-  <programme start="20261212024500 +0000" stop="20261212044500 +0000" channel="beINSPORTS1.fr">
-    <title>Football : Süper Lig</title>
-    <desc>Galatasaray v RizesporRetransmission d'un match du championnat de Turquie de football, appelé Süper Lig.</desc>
+  <programme start="20261212043000 +0000" stop="20261212044500 +0000" channel="beINSPORTS1.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>Ça se passe sur beIN SPORTS.</desc>
   </programme>
   <programme start="20261212044500 +0000" stop="20261212050000 +0000" channel="beINSPORTS1.fr">
     <title>Ça se passe sur beIN SPORTS</title>
@@ -25187,109 +25032,85 @@
     <title>A point</title>
     <desc>A point.</desc>
   </programme>
-  <programme start="20261210010000 +0000" stop="20261210030000 +0000" channel="beINSPORTS2.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
+  <programme start="20261213133000 +0000" stop="20261213140000 +0000" channel="beINSPORTS1.fr">
+    <title>This is Paris</title>
+    <desc>This is Paris.</desc>
   </programme>
-  <programme start="20261210030000 +0000" stop="20261210034500 +0000" channel="beINSPORTS2.fr">
-    <title>Au-delà des sommets</title>
-    <desc>Pendant un an, focus sur l'équipe de France de para ski alpin dans sa préparation intense pour les Jeux paralympiques de Milan‑Cortina.</desc>
+  <programme start="20261213140000 +0000" stop="20261213143000 +0000" channel="beINSPORTS1.fr">
+    <title>Champions Cup</title>
+    <desc>Champions Cup.</desc>
   </programme>
-  <programme start="20261210034500 +0000" stop="20261210041500 +0000" channel="beINSPORTS2.fr">
-    <title>Sport 50</title>
-    <desc>Nicolas et Julia, deux athlètes engagés, ont parcouru près de 1000 kilomètres entre Paris et Chamonix, à raison de 50 kilomètres par jour pendant 20 jours. Leur objectif : aller à la rencontre de clubs sportifs, d'associations, d'élus locaux et d'experts afin de comprendre concrètement comment le changement climatique impacte la pratique du sport et comment les acteurs du secteur s'adaptent au quotidien.</desc>
+  <programme start="20261213143000 +0000" stop="20261213151500 +0000" channel="beINSPORTS1.fr">
+    <title>Rugby Pack</title>
+    <desc>Rugby Pack.</desc>
   </programme>
-  <programme start="20261210041500 +0000" stop="20261210044500 +0000" channel="beINSPORTS2.fr">
-    <title>Terrains d'espoirs</title>
-    <desc>Le parcours des jeunes footballeurs camerounais lors de tournois de détection organisés à Yaoundé, véritable tremplin vers le monde professionnel, à l'image de Wilfried Singo et André-Frank Zambo Anguissa.</desc>
+  <programme start="20261213151500 +0000" stop="20261213171500 +0000" channel="beINSPORTS1.fr">
+    <title>Rugby : Champions Cup</title>
+    <desc>Bordeaux-Bègles v StormersRetransmission d'un match de Champions Cup de rugby à XV.</desc>
   </programme>
-  <programme start="20261210044500 +0000" stop="20261210050000 +0000" channel="beINSPORTS2.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
+  <programme start="20261213171500 +0000" stop="20261213173000 +0000" channel="beINSPORTS1.fr">
+    <title>Rugby Pack</title>
+    <desc>Rugby Pack.</desc>
   </programme>
-  <programme start="20261210050000 +0000" stop="20261210070000 +0000" channel="beINSPORTS2.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
+  <programme start="20261213173000 +0000" stop="20261213180000 +0000" channel="beINSPORTS1.fr">
+    <title>SNL NFL</title>
+    <desc>SNL NFL.</desc>
   </programme>
-  <programme start="20261210070000 +0000" stop="20261210090000 +0000" channel="beINSPORTS2.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
-  </programme>
-  <programme start="20261210090000 +0000" stop="20261210110000 +0000" channel="beINSPORTS2.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
-  </programme>
-  <programme start="20261210110000 +0000" stop="20261210130000 +0000" channel="beINSPORTS2.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
-  </programme>
-  <programme start="20261210130000 +0000" stop="20261210150000 +0000" channel="beINSPORTS2.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
-  </programme>
-  <programme start="20261210150000 +0000" stop="20261210170000 +0000" channel="beINSPORTS2.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
-  </programme>
-  <programme start="20261210170000 +0000" stop="20261210173000 +0000" channel="beINSPORTS2.fr">
-    <title>Made in England</title>
-    <desc>Made in England.</desc>
-  </programme>
-  <programme start="20261210173000 +0000" stop="20261210174500 +0000" channel="beINSPORTS2.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261210174500 +0000" stop="20261210183000 +0000" channel="beINSPORTS2.fr">
-    <title>NFL Extra</title>
-    <desc>NFL Extra.</desc>
-  </programme>
-  <programme start="20261210183000 +0000" stop="20261210184500 +0000" channel="beINSPORTS2.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261210184500 +0000" stop="20261210204500 +0000" channel="beINSPORTS2.fr">
-    <title>Basket-ball : Euroligue masculine</title>
-    <desc>Hapoel Tel Aviv v ASVEL Lyon-VilleurbanneA suivre des matchs de la prestigieuse EuroLigue de basket-ball, officiellement appelée EuroLeague.</desc>
-  </programme>
-  <programme start="20261210204500 +0000" stop="20261210210000 +0000" channel="beINSPORTS2.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261210210000 +0000" stop="20261210230000 +0000" channel="beINSPORTS2.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
-  </programme>
-  <programme start="20261210230000 +0000" stop="20261211010000 +0000" channel="beINSPORTS2.fr">
-    <title>Football</title>
-    <desc>Suivez un match d'une compétition de football, un sport appelé soccer en Amérique du Nord.</desc>
-  </programme>
-  <programme start="20261211010000 +0000" stop="20261211011500 +0000" channel="beINSPORTS2.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261211011500 +0000" stop="20261211041500 +0000" channel="beINSPORTS2.fr">
+  <programme start="20261213180000 +0000" stop="20261213210000 +0000" channel="beINSPORTS1.fr">
     <title>Football américain : NFL</title>
-    <desc>New England Patriots v Minnesota VikingDiffusion d'un match de la NFL (National Football League).</desc>
+    <desc>Cincinnati Bengals v Kansas City ChiefsC'est le choc de la 14e journée qui oppose deux équipes du haut du tableau de la Conférence américaine, entre Cincinnati Bengals et Kansas City Chiefs. Devant leur public, les Bengals de Joe Burrow sont favoris et se doivent de sortir un match parfait pour battre un concurrent direct.</desc>
   </programme>
-  <programme start="20261211041500 +0000" stop="20261211043000 +0000" channel="beINSPORTS2.fr">
+  <programme start="20261213210000 +0000" stop="20261213213000 +0000" channel="beINSPORTS1.fr">
+    <title>SNL NFL</title>
+    <desc>SNL NFL.</desc>
+  </programme>
+  <programme start="20261213213000 +0000" stop="20261214003000 +0000" channel="beINSPORTS1.fr">
+    <title>Football américain : NFL</title>
+    <desc>San Fransisco 49ers v Los Angeles RamsDiffusion d'un match de la NFL (National Football League).</desc>
+  </programme>
+  <programme start="20261214003000 +0000" stop="20261214010000 +0000" channel="beINSPORTS1.fr">
+    <title>beIN Zap</title>
+    <desc>beIN Zap.</desc>
+  </programme>
+  <programme start="20261214010000 +0000" stop="20261214011500 +0000" channel="beINSPORTS1.fr">
     <title>Ça se passe sur beIN SPORTS</title>
     <desc>Ça se passe sur beIN SPORTS.</desc>
   </programme>
-  <programme start="20261211043000 +0000" stop="20261211044500 +0000" channel="beINSPORTS2.fr">
+  <programme start="20261214011500 +0000" stop="20261214041500 +0000" channel="beINSPORTS1.fr">
+    <title>Football américain : NFL</title>
+    <desc>Green Bay Packers v Buffalo BillsDiffusion d'un match de la NFL (National Football League).</desc>
+  </programme>
+  <programme start="20261214041500 +0000" stop="20261214043000 +0000" channel="beINSPORTS1.fr">
     <title>Ça se passe sur beIN SPORTS</title>
     <desc>Ça se passe sur beIN SPORTS.</desc>
   </programme>
-  <programme start="20261211044500 +0000" stop="20261211050000 +0000" channel="beINSPORTS2.fr">
+  <programme start="20261214043000 +0000" stop="20261214044500 +0000" channel="beINSPORTS1.fr">
     <title>Ça se passe sur beIN SPORTS</title>
     <desc>Ça se passe sur beIN SPORTS.</desc>
   </programme>
-  <programme start="20261211050000 +0000" stop="20261211070000 +0000" channel="beINSPORTS2.fr">
-    <title>Football : Bundesliga</title>
-    <desc>Schalke 04 v Borussia DortmundDe retour dans l'élite, le club de Gelsenkirchen traverse une période très difficile, avec un bilan d'une seule victoire pour quatre nuls et six défaites. Et la tâche s'annonce encore difficile pour Schalke 04 qui accueille le leader, le Borussia Dortmund. Un BVB qui sort toutefois de son premier revers de la saison en championnat face au Bayer Leverkusen (1-2), et qui cherchera à relancer la machine face à son rival historique.</desc>
+  <programme start="20261214044500 +0000" stop="20261214050000 +0000" channel="beINSPORTS1.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>Ça se passe sur beIN SPORTS.</desc>
   </programme>
-  <programme start="20261211070000 +0000" stop="20261211090000 +0000" channel="beINSPORTS2.fr">
-    <title>Football : Ligue 2 BKT</title>
-    <desc>Saint-Etienne v NancyLa 14e journée de la Ligue 2 BKT offre une alléchante affiche entre Saint-Etienne et Nancy. Leaders au soir de la 12e journée, les Stéphanois de Maxime Bernauer reçoivent, dans leur stade mythique Geoffroy-Guichard, la surprise nancéienne, deuxième du classement après 12 rencontres.</desc>
+  <programme start="20261214050000 +0000" stop="20261214070000 +0000" channel="beINSPORTS1.fr">
+    <title>Rugby : Champions Cup</title>
+    <desc>Saracens v La RochelleRetransmission d'un match de Champions Cup de rugby à XV.</desc>
+  </programme>
+  <programme start="20261214070000 +0000" stop="20261214090000 +0000" channel="beINSPORTS1.fr">
+    <title>Rugby : Champions Cup</title>
+    <desc>Bordeaux-Bègles v StormersRetransmission d'un match de Champions Cup de rugby à XV.</desc>
+  </programme>
+  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="beINSPORTS1.fr">
+    <title>This is Paris</title>
+    <desc>This is Paris.</desc>
+  </programme>
+  <programme start="20261214093000 +0000" stop="20261214094500 +0000" channel="beINSPORTS1.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>Ça se passe sur beIN SPORTS.</desc>
+  </programme>
+  <programme start="20261214094500 +0000" stop="20261214114500 +0000" channel="beINSPORTS1.fr">
+    <title>Basket-ball : NBA</title>
+    <desc>San Antonio Spurs v Los Angeles ClippersDiffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
   </programme>
   <programme start="20261211090000 +0000" stop="20261211110000 +0000" channel="beINSPORTS2.fr">
     <title>Football : Süper Lig</title>
@@ -25466,5 +25287,97 @@
   <programme start="20261213130000 +0000" stop="20261213134500 +0000" channel="beINSPORTS2.fr">
     <title>NFL Extra</title>
     <desc>NFL Extra.</desc>
+  </programme>
+  <programme start="20261213134500 +0000" stop="20261213140000 +0000" channel="beINSPORTS2.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>Ça se passe sur beIN SPORTS.</desc>
+  </programme>
+  <programme start="20261213140000 +0000" stop="20261213143000 +0000" channel="beINSPORTS2.fr">
+    <title>beIN Zap</title>
+    <desc>beIN Zap.</desc>
+  </programme>
+  <programme start="20261213143000 +0000" stop="20261213144500 +0000" channel="beINSPORTS2.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>Ça se passe sur beIN SPORTS.</desc>
+  </programme>
+  <programme start="20261213144500 +0000" stop="20261213161500 +0000" channel="beINSPORTS2.fr">
+    <title>Handball : Euro féminin</title>
+    <desc>Pays-Bas v FranceAvec trois victoires en autant de rencontres dans le groupe E, les Françaises se sont brillamment qualifiées pour le tour principal de cet Euro féminin. Elles entament cette seconde phase face aux Pays-Bas, qui ont déjà connu la défaite au tour précédent.</desc>
+  </programme>
+  <programme start="20261213161500 +0000" stop="20261213170000 +0000" channel="beINSPORTS2.fr">
+    <title>Handball : avant-match</title>
+    <desc>Handball : avant-match.</desc>
+  </programme>
+  <programme start="20261213170000 +0000" stop="20261213184500 +0000" channel="beINSPORTS2.fr">
+    <title>Handball : Euro féminin</title>
+    <desc>Allemagne v FranceRetransmission de matchs de l'Euro féminin de handball.</desc>
+  </programme>
+  <programme start="20261213184500 +0000" stop="20261213190000 +0000" channel="beINSPORTS2.fr">
+    <title>Handball : après-match</title>
+    <desc>Handball : après-match.</desc>
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213191500 +0000" channel="beINSPORTS2.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>Ça se passe sur beIN SPORTS.</desc>
+  </programme>
+  <programme start="20261213191500 +0000" stop="20261213193000 +0000" channel="beINSPORTS2.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>Ça se passe sur beIN SPORTS.</desc>
+  </programme>
+  <programme start="20261213193000 +0000" stop="20261213200000 +0000" channel="beINSPORTS2.fr">
+    <title>This is Paris</title>
+    <desc>This is Paris.</desc>
+  </programme>
+  <programme start="20261213200000 +0000" stop="20261213201500 +0000" channel="beINSPORTS2.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>Ça se passe sur beIN SPORTS.</desc>
+  </programme>
+  <programme start="20261213201500 +0000" stop="20261213203000 +0000" channel="beINSPORTS2.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>Ça se passe sur beIN SPORTS.</desc>
+  </programme>
+  <programme start="20261213203000 +0000" stop="20261213223000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Championnat du Portugal</title>
+    <desc>FC Porto v Estrela AmadoraRetransmission d'un match du Championnat du Portugal de football. Fondée en 1934, il s'agit de la plus haute compétition de football du Portugal.</desc>
+  </programme>
+  <programme start="20261213223000 +0000" stop="20261214003000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Bundesliga</title>
+    <desc>Hoffenheim v Bayern MunichSuivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne.</desc>
+  </programme>
+  <programme start="20261214003000 +0000" stop="20261214023000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Ligue 2 BKT</title>
+    <desc>Pau v Saint-EtienneRetransmission d'une rencontre disputée dans le cadre de la Ligue 2, la deuxième division du championnat de football professionnel en France.</desc>
+  </programme>
+  <programme start="20261214023000 +0000" stop="20261214024500 +0000" channel="beINSPORTS2.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>Ça se passe sur beIN SPORTS.</desc>
+  </programme>
+  <programme start="20261214024500 +0000" stop="20261214030000 +0000" channel="beINSPORTS2.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>Ça se passe sur beIN SPORTS.</desc>
+  </programme>
+  <programme start="20261214030000 +0000" stop="20261214050000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Süper Lig</title>
+    <desc>Eyupspor v GalatasarayRetransmission d'un match du championnat de Turquie de football, appelé Süper Lig.</desc>
+  </programme>
+  <programme start="20261214050000 +0000" stop="20261214070000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Bundesliga</title>
+    <desc>Hoffenheim v Bayern MunichSuivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne.</desc>
+  </programme>
+  <programme start="20261214070000 +0000" stop="20261214090000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Süper Lig</title>
+    <desc>Fenerbahçe v TrabzonsporRetransmission d'un match du championnat de Turquie de football, appelé Süper Lig.</desc>
+  </programme>
+  <programme start="20261214090000 +0000" stop="20261214091500 +0000" channel="beINSPORTS2.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>Ça se passe sur beIN SPORTS.</desc>
+  </programme>
+  <programme start="20261214091500 +0000" stop="20261214100000 +0000" channel="beINSPORTS2.fr">
+    <title>NFL Extra</title>
+    <desc>NFL Extra.</desc>
+  </programme>
+  <programme start="20261214100000 +0000" stop="20261214123000 +0000" channel="beINSPORTS2.fr">
+    <title>Football américain : NFL</title>
+    <desc>Cincinnati Bengals v Kansas City ChiefsC'est le choc de la 14e journée qui oppose deux équipes du haut du tableau de la Conférence américaine, entre Cincinnati Bengals et Kansas City Chiefs. Devant leur public, les Bengals de Joe Burrow sont favoris et se doivent de sortir un match parfait pour battre un concurrent direct.</desc>
   </programme>
 </tv>
