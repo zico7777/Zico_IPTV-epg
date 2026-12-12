@@ -4,7 +4,7 @@
 http://go.iptvhn.net:25461/7243/72432023/1234
 
 #EXTINF:-1 tvg-id="Canal.Discovery.Channel.(Costa.Rica).cr" tvg-name="DISCOVERY CHANNEL" tvg-logo="https://i.ibb.co/bRRTP5ZW/Discovery-Channel-Logo-2016-700x394.png" group-title="Culturales" tvg-group="Culturales",DISCOVERY CHANNEL
-http://playtvch.lat:2082/Frankyvarela/91682929262/2455
+http://go.iptvhn.net:25461/7243/72432023/1231
 
 #EXTINF:-1 tvg-id="Canal.Discovery.World.Latinoamérica.cr" tvg-name="DISCOVERY WORLD" tvg-logo="https://i.ibb.co/Qvdy027f/Discovery-World-HD.jpg" group-title="Culturales" tvg-group="Culturales",DISCOVERY WORLD
 http://redworld.pro:8880/marcos6@72639/81266785849/318613
@@ -22,13 +22,13 @@ http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/769680.m3u8
 http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/769240.m3u8
 
 #EXTINF:-1 tvg-id="Canal.TLC.(Costa.Rica).cr" tvg-name="TLC" tvg-logo="https://i.ibb.co/hRNf1Qj9/tlc-seeklogo.png" group-title="Culturales" tvg-group="Culturales",TLC
-http://redworld.pro:8880/marcos6@72639/81266785849/318629
+http://go.iptvhn.net:25461/7243/72432023/1274
 
 #EXTINF:-1 tvg-id="DiscoveryID.mx" tvg-name="DISCOVERY ID" tvg-logo="https://i.ibb.co/Dg7Hnvfr/investigation-discovery-seeklogo.png" group-title="Culturales" tvg-group="Culturales",DISCOVERY ID
 http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/769697.m3u8
 
 #EXTINF:-1 tvg-id="HGTV" tvg-name="HGTV" tvg-logo="https://i.ibb.co/ccyy7W3H/hgtv-seeklogo.png" group-title="Culturales" tvg-group="Culturales",HGTV
-http://redworld.pro:8880/gwvgcmuhpx/E5bACHxTEvZN/318631
+http://go.iptvhn.net:25461/7243/72432023/3357
 
 #EXTINF:-1 tvg-id="Canal.National.Geographic.(Costa.Rica).cr" tvg-name="NAT GEO" tvg-logo="https://i.ibb.co/7tw0XrS5/national-geographic-1024.png" group-title="Culturales" tvg-group="Culturales",NAT GEO
 http://redworld.pro:8880/marcos6@72639/81266785849/318620
@@ -52,19 +52,16 @@ http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/1035972.m3u8
 http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/1035881.m3u8
 
 #EXTINF:-1 tvg-id="Canal.A&amp;E.(Costa.Rica).cr" tvg-name="A&E" tvg-logo="https://i.ibb.co/9kKWYBY7/AE-Logo-500x281.png" group-title="Entretenimiento" tvg-group="Entretenimiento",A&E
-http://redworld.pro:8880/marcos6@72639/81266785849/414453
+http://go.iptvhn.net:25461/7243/72432023/1345
 
 #EXTINF:-1 tvg-id="Adult Swin" tvg-name="ADULT SWIN" tvg-logo="https://puntozrb.lat/LOGOS/adultswimmas.png" group-title="Entretenimiento" tvg-group="Entretenimiento",ADULT SWIN
 http://go.iptvhn.net:25461/7243/72432023/3424
 
-#EXTINF:-1 tvg-id="Bitme" tvg-name="BITME" tvg-logo="https://puntozrb.lat/LOGOS/bitmenew.png" group-title="Entretenimiento" tvg-group="Entretenimiento",BITME
-http://rabbittv.online:2095/live/GuiovanniBenavides/ksqn5wcJwQ/529.m3u8
-
 #EXTINF:-1 tvg-id="Film&Arts" tvg-name="FILM & ARTS" tvg-logo="https://i.ibb.co/MDZ40zQz/Film-Arts.jpg" group-title="Entretenimiento" tvg-group="Entretenimiento",FILM & ARTS
-http://latinostream.xyz:80/play/live/USm9Dmft32/AwfRDr5VeB/1036276.m3u8
+http://go.iptvhn.net:25461/7243/72432023/1970
 
 #EXTINF:-1 tvg-id="Canal.E!.Entertainment.Television.(Costa.Rica).cr" tvg-name="E!" tvg-logo="https://i.ibb.co/nMtn6gzv/E-1990.jpg" group-title="Entretenimiento" tvg-group="Entretenimiento",E!
-http://redworld.pro:8880/gwvgcmuhpx/E5bACHxTEvZN/318626
+http://go.iptvhn.net:25461/7243/72432023/1269
 
 #EXTINF:-1 tvg-id="Comedy Central" tvg-name="COMEDY CENTRAL" tvg-logo="https://i.ibb.co/4ng6jMdF/Com-Cen-scribble.jpg" group-title="Entretenimiento" tvg-group="Entretenimiento",COMEDY CENTRAL
 http://playtvch.lat:2082/Frankyvarela/91682929262/2682
