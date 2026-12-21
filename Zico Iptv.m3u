@@ -100,9 +100,9 @@ http://go.iptvhn.net:25461/7243/72432023/1303
 http://go.iptvhn.net:25461/7243/72432023/1292
 
 #EXTINF:-1 tvg-id="Canal.Cinemax.(Costa.Rica).cr" tvg-name="CINEMAX" tvg-logo="https://i.ibb.co/2YWbz4K1/Cinemax-2011-Yellow.jpg" group-title="Peliculas y Series" tvg-group="Peliculas y Series",CINEMAX
-http://goltv.xyz/9C00D37FA785/0D37FA7859C0/614836
+http://starlatino.tv:8880/gonzalo@2983/4yT3Mt9abarh/414457
 
-#EXTINF:-1 tvg-id="TNT" tvg-name="TNT" tvg-logo="https://i.ibb.co/hxn1HWgt/TNT-Latinoam-rica-2011.jpg" group-title="Peliculas y Series" tvg-group="Peliculas y Series",TNT
+#EXTINF:-1 tvg-id="Canal.TNT.(Costa.Rica).cr" tvg-name="TNT" tvg-logo="https://i.ibb.co/hxn1HWgt/TNT-Latinoam-rica-2011.jpg" group-title="Peliculas y Series" tvg-group="Peliculas y Series",TNT
 http://go.iptvhn.net:25461/7243/72432023/1346
 
 #EXTINF:-1 tvg-id="Canal.Golden.(Costa.Rica).cr" tvg-name="GOLDEN" tvg-logo="https://i.ibb.co/Xx5vw6Bx/Golden-Edge.jpg" group-title="Peliculas y Series" tvg-group="Peliculas y Series",GOLDEN
@@ -138,10 +138,10 @@ http://go.iptvhn.net:25461/7243/72432023/1299
 #EXTINF:-1 tvg-id="Panico.cr" tvg-name="PANICO" tvg-logo="https://i.ibb.co/M5ZLQp3Y/Paniconvv.webp" group-title="Peliculas y Series" tvg-group="Peliculas y Series",PANICO
 http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/769430.m3u8
 
-#EXTINF:-1 tvg-id="Space" tvg-name="SPACE" tvg-logo="https://i.ibb.co/svH6XHsy/Space-2008.jpg" group-title="Peliculas y Series" tvg-group="Peliculas y Series",SPACE
+#EXTINF:-1 tvg-id="Canal.Space.(Costa.Rica).cr" tvg-name="SPACE" tvg-logo="https://i.ibb.co/svH6XHsy/Space-2008.jpg" group-title="Peliculas y Series" tvg-group="Peliculas y Series",SPACE
 http://go.iptvhn.net:25461/7243/72432023/3360
 
-#EXTINF:-1 tvg-id="Sony" tvg-name="SONY CHANNEL" tvg-logo="https://i.ibb.co/7JYwxpgZ/Sony-Channel-2019.jpg" group-title="Peliculas y Series" tvg-group="Peliculas y Series",SONY CHANNEL
+#EXTINF:-1 tvg-id="Canal.Sony.(Costa.Rica).cr" tvg-name="SONY CHANNEL" tvg-logo="https://i.ibb.co/7JYwxpgZ/Sony-Channel-2019.jpg" group-title="Peliculas y Series" tvg-group="Peliculas y Series",SONY CHANNEL
 http://go.iptvhn.net:25461/7243/72432023/1951
 
 #EXTINF:-1 tvg-id="Canal.Warner.TV.(Costa.Rica).cr" tvg-name="WARNER" tvg-logo="https://i.ibb.co/6cWZqQ8h/Warner-Bros-Pictures-2023-Print-color.jpg" group-title="Peliculas y Series" tvg-group="Peliculas y Series",WARNER
