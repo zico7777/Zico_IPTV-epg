@@ -64,10 +64,10 @@ http://go.iptvhn.net:25461/7243/72432023/1970
 http://go.iptvhn.net:25461/7243/72432023/1269
 
 #EXTINF:-1 tvg-id="Comedy Central" tvg-name="COMEDY CENTRAL" tvg-logo="https://i.ibb.co/4ng6jMdF/Com-Cen-scribble.jpg" group-title="Entretenimiento" tvg-group="Entretenimiento",COMEDY CENTRAL
-http://playtvch.lat:2082/Frankyvarela/91682929262/2682
+http://tv.supercabletv.com:25461/live/55874103/55874103/67.m3u8
 
 #EXTINF:-1 tvg-id="Food Network" tvg-name="FOOD NETWORK" tvg-logo="https://i.ibb.co/M5K5qqmc/Food-Net-Logo.jpg" group-title="Entretenimiento" tvg-group="Entretenimiento",FOOD NETWORK
-http://playtvch.lat:2082/Frankyvarela/91682929262/6348
+http://latinostream.xyz/live/USm9Dmft32/AwfRDr5VeB/769804.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Elgourmet.(Costa.Rica).cr" tvg-name="EL GOURMET" tvg-logo="https://i.ibb.co/gF9szFdc/Elgourmet-23.jpg" group-title="Entretenimiento" tvg-group="Entretenimiento",EL GOURMET
 http://go.iptvhn.net:25461/7243/72432023/2354
@@ -88,7 +88,7 @@ http://starlatino.tv:8880/RosyVergara/cw2pWbD4NUFV/414471
 http://go.iptvhn.net:25461/7243/72432023/1287
 
 #EXTINF:-1 tvg-id="Canal.USA.Network.(Costa.Rica).cr" tvg-name="USA SERIES" tvg-logo="https://i.ibb.co/M5hycnLT/usa-network-seeklogo.png" group-title="Peliculas y Series" tvg-group="Peliculas y Series",USA SERIES
-http://playtvch.lat:2082/Frankyvarela/91682929262/30628
+http://tv.supercabletv.com:25461/live/55874103/55874103/52.m3u8
 
 #EXTINF:-1 tvg-id="Canal.DHE.cl" tvg-logo="https://i.ibb.co/wF23Ls4M/canal-dhe-seeklogo.png" group-title="Peliculas y Series" tvg-group="Peliculas y Series",DHE
 http://go.iptvhn.net:25461/7243/72432023/1965
@@ -131,6 +131,9 @@ http://go.iptvhn.net:25461/7243/72432023/1295
 
 #EXTINF:-1 tvg-id="Canal.Lifetime.(Costa.Rica).cr" tvg-name="LIFETIME" tvg-logo="https://i.ibb.co/ZpFShpjr/Lifetime-2020.jpg" group-title="Peliculas y Series" tvg-group="Peliculas y Series",LIFETIME
 http://go.iptvhn.net:25461/7243/72432023/1272
+
+#EXTINF:-1 tvg-id="Canal.Paramount.(Costa.Rica).cr" tvg-name="PARAMOUNT+" tvg-logo="" group-title="Peliculas y Series" tvg-group="Peliculas y Series",LIFETIME
+http://starlatino.tv:8880/live/gonzalo@2983/4yT3Mt9abarh/449493.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Multipremier.cl" tvg-name="MULTIPREMIER" tvg-logo="" group-title="Peliculas y Series" tvg-group="Peliculas y Series",MULTIPREMIER
 http://go.iptvhn.net:25461/7243/72432023/1299
@@ -205,7 +208,7 @@ http://goltv.xyz/9C00D37FA785/0D37FA7859C0/360915
 http://lucidhosting.xyz:82/live/adrianm/tKRCn@C2Evh/1990.m3u8
 
 #EXTINF:-1 tvg-id="TUDN.us" tvg-name="TUDN" tvg-logo="http://imgfz.com/i/9VImknQ.jpeg" group-title="Deportes" tvg-group="Deportes",TUDN
-http://rabbittv.online:2095/live/GuiovanniBenavides/ksqn5wcJwQ/138933.m3u8
+http://flowzy.work:8080/live/tvenvivo51104/gDUD7MXew7fB/544047.m3u8
 
 #EXTINF:-1 tvg-id="DSPORTS.(ARG).dtvsp" tvg-name="D SPORT 1" tvg-logo="http://imgfz.com/i/jeDZ08o.png" group-title="Deportes" tvg-group="Deportes",D SPORT 1
 http://videoncabletv.com:80/MAGRGRMLD9W/B5994M34/1410777
