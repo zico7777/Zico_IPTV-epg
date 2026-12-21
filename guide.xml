@@ -74,7 +74,7 @@
     <display-name>ADULT SWIN</display-name>
     <icon src="https://puntozrb.lat/LOGOS/adultswimmas.png" />
   </channel>
-  <channel id="Film&amp;Arts">
+  <channel id="Canal.Film.&amp;amp;.Arts.ar">
     <display-name>FILM &amp; ARTS</display-name>
     <icon src="https://i.ibb.co/MDZ40zQz/Film-Arts.jpg" />
   </channel>
@@ -118,7 +118,7 @@
     <display-name>USA SERIES</display-name>
     <icon src="https://i.ibb.co/M5hycnLT/usa-network-seeklogo.png" />
   </channel>
-  <channel id="Canal.Cinecanal.(México).mx">
+  <channel id="Canal.Cinecanal.(Costa.Rica).cr">
     <display-name>CINECANAL</display-name>
     <icon src="https://i.ibb.co/8WZ4rPz/Cinecanal-HD-April-2010-1.jpg" />
   </channel>
@@ -161,7 +161,7 @@
     <display-name>UNIVERSAL COMEDY</display-name>
     <icon src="https://i.ibb.co/FLHk8mXz/universal-comedy.png" />
   </channel>
-  <channel id="Studio Universal">
+  <channel id="Canal.Studio.Universal.(México).mx">
     <display-name>STUDIO UNIVERSAL</display-name>
     <icon src="https://i.ibb.co/pBfZ1jBR/universal-studios-pictures-4518.png" />
   </channel>
@@ -1563,218 +1563,6 @@
     <title lang="es">La noche de TyC Sports</title>
     <sub-title lang="es">Héctor Baldassi; Brian Fernández; Lucas Blondel</sub-title>
   </programme>
-  <programme start="20261220000500 -0600" stop="20261220021300 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Volando alto</title>
-  </programme>
-  <programme start="20261220021300 -0600" stop="20261220035700 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">The Kid</title>
-  </programme>
-  <programme start="20261220035700 -0600" stop="20261220050800 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Henry &amp; Klauss Maestros</title>
-  </programme>
-  <programme start="20261220050800 -0600" stop="20261220070000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Al mejor postor</title>
-  </programme>
-  <programme start="20261220070000 -0600" stop="20261220091600 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Jamás Besada</title>
-  </programme>
-  <programme start="20261220091600 -0600" stop="20261220110100 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Dibu 2, La Venganza de Nasty</title>
-  </programme>
-  <programme start="20261220110100 -0600" stop="20261220143000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Corazón Valiente</title>
-  </programme>
-  <programme start="20261220143000 -0600" stop="20261220170000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Bajo la misma estrella</title>
-  </programme>
-  <programme start="20261220170000 -0600" stop="20261220192900 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Un Viaje de Diez Metros</title>
-  </programme>
-  <programme start="20261220192900 -0600" stop="20261220220000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Talentos Ocultos</title>
-    <desc lang="es">Katherine G. Johnson (Taraji P. Henson), Dorothy Vaughan (Octavia Spencer) y Mary Jackson (Janelle Monáe) son tres chicas brillantes de color que trabajan en una importante misión para la NASA – lanzar al primer hombre al espacio – para recobrar la confianza de la nación en la carrera espacial contra los soviéticos.</desc>
-    <credits>
-      <director>Theodore Melfi</director>
-      <actor>Taraji P. Henson</actor>
-      <actor>Octavia Spencer</actor>
-      <actor>Janelle Monáe</actor>
-      <actor>Kevin Costner</actor>
-      <actor>Kirsten Dunst</actor>
-      <actor>Jim Parsons</actor>
-      <producer>Donna Gigliotti</producer>
-      <producer>Peter Chernin</producer>
-      <composer>Hans Zimmer</composer>
-      <composer>Pharrell Williams</composer>
-    </credits>
-    <date>2017</date>
-    <category lang="es">Drama</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/talentos_ocultos.jpg" />
-    <rating system="MX">
-      <value>PG</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220220000 -0600" stop="20261220234500 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Un equipo milagroso</title>
-  </programme>
-  <programme start="20261220234500 -0600" stop="20261221012700 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Por fin adolescente</title>
-  </programme>
-  <programme start="20261221012700 -0600" stop="20261221031800 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Huracán La lucha interna</title>
-  </programme>
-  <programme start="20261221031800 -0600" stop="20261221050700 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">La Playa</title>
-  </programme>
-  <programme start="20261221050700 -0600" stop="20261221070000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Across the River and</title>
-  </programme>
-  <programme start="20261221070000 -0600" stop="20261221081600 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Henry &amp; Klauss Maestros</title>
-  </programme>
-  <programme start="20261221081600 -0600" stop="20261221101200 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Reefa el artista</title>
-  </programme>
-  <programme start="20261221101200 -0600" stop="20261221120000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Sin rodeos</title>
-  </programme>
-  <programme start="20261221120000 -0600" stop="20261221140500 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">High Strung Free Dance</title>
-  </programme>
-  <programme start="20261221140500 -0600" stop="20261221161300 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Más Allá de la Montaña</title>
-    <desc lang="es">Atrincherados tras un trágico accidente aéreo, dos desconocidos deben forjar una conexión para sobrevivir a los elementos extremos de una remota montaña cubierta de nieve. Cuando se dan cuenta que la ayuda no vendrá, se ven forzados a un peligroso viaje a través de cientos de kilómetros de desierto de nieve, ayudándose entre si para soportar y descubrir la fuerza que ellos nunca habían visto.</desc>
-    <credits>
-      <director>Hany Abu-Assad</director>
-      <actor>Idris Elba</actor>
-      <actor>Kate Winslet</actor>
-      <producer>Peter Chernin</producer>
-      <producer>Dylan Clark</producer>
-    </credits>
-    <date>2017</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventura</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/la_montana_entre_nosotros.jpg" />
-    <rating system="MX">
-      <value>PG-13</value>
-    </rating>
-    <star-rating system="MX">
-      <value>6.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261221161300 -0600" stop="20261221180700 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Vacaciones de la Fam. Johnson</title>
-  </programme>
-  <programme start="20261221180700 -0600" stop="20261221201400 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Volando alto</title>
-  </programme>
-  <programme start="20261221201400 -0600" stop="20261221220000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Un equipo milagroso</title>
-  </programme>
-  <programme start="20261221220000 -0600" stop="20261222001500 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">La favorita</title>
-  </programme>
-  <programme start="20261222001500 -0600" stop="20261222021200 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Martha Marcy May Marlene</title>
-  </programme>
-  <programme start="20261222021200 -0600" stop="20261222035700 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">The Kid</title>
-  </programme>
-  <programme start="20261222035700 -0600" stop="20261222052300 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">La gran aventura de Los Lunnis</title>
-  </programme>
-  <programme start="20261222052300 -0600" stop="20261222070000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Algo azul</title>
-  </programme>
-  <programme start="20261222070000 -0600" stop="20261222085800 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Sólo se vive una vez</title>
-  </programme>
-  <programme start="20261222085800 -0600" stop="20261222112900 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Terremoto 8.5</title>
-  </programme>
-  <programme start="20261222112900 -0600" stop="20261222133300 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Jamás Besada</title>
-  </programme>
-  <programme start="20261222133300 -0600" stop="20261222153400 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Nueve Meses</title>
-  </programme>
-  <programme start="20261222153400 -0600" stop="20261222173800 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Los expedientes secretos X</title>
-  </programme>
-  <programme start="20261222173800 -0600" stop="20261222195500 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">La Increíble Vida de Walter Mitty</title>
-  </programme>
-  <programme start="20261222195500 -0600" stop="20261222220000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Este cuerpo no es mío</title>
-  </programme>
-  <programme start="20261222220000 -0600" stop="20261223002800 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Talentos Ocultos</title>
-    <desc lang="es">Katherine G. Johnson (Taraji P. Henson), Dorothy Vaughan (Octavia Spencer) y Mary Jackson (Janelle Monáe) son tres chicas brillantes de color que trabajan en una importante misión para la NASA – lanzar al primer hombre al espacio – para recobrar la confianza de la nación en la carrera espacial contra los soviéticos.</desc>
-    <credits>
-      <director>Theodore Melfi</director>
-      <actor>Taraji P. Henson</actor>
-      <actor>Octavia Spencer</actor>
-      <actor>Janelle Monáe</actor>
-      <actor>Kevin Costner</actor>
-      <actor>Kirsten Dunst</actor>
-      <actor>Jim Parsons</actor>
-      <producer>Donna Gigliotti</producer>
-      <producer>Peter Chernin</producer>
-      <composer>Hans Zimmer</composer>
-      <composer>Pharrell Williams</composer>
-    </credits>
-    <date>2017</date>
-    <category lang="es">Drama</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/talentos_ocultos.jpg" />
-    <rating system="MX">
-      <value>PG</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261223002800 -0600" stop="20261223022400 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">La duquesa</title>
-  </programme>
-  <programme start="20261223022400 -0600" stop="20261223034000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Banana split</title>
-  </programme>
-  <programme start="20261223034000 -0600" stop="20261223052600 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">La Playa</title>
-  </programme>
-  <programme start="20261223052600 -0600" stop="20261223070000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Sin rodeos</title>
-  </programme>
-  <programme start="20261223070000 -0600" stop="20261223092700 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Terremoto 8.5</title>
-  </programme>
-  <programme start="20261223092700 -0600" stop="20261223111000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Sin rodeos</title>
-  </programme>
-  <programme start="20261223111000 -0600" stop="20261223130400 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Vacaciones de la Fam. Johnson</title>
-  </programme>
-  <programme start="20261223130400 -0600" stop="20261223145000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Dibu 2, La Venganza de Nasty</title>
-  </programme>
-  <programme start="20261223145000 -0600" stop="20261223170000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Alta Fidelidad</title>
-  </programme>
-  <programme start="20261223170000 -0600" stop="20261223192800 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Bajo la misma estrella</title>
-  </programme>
-  <programme start="20261223192800 -0600" stop="20261223220000 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Un Viaje de Diez Metros</title>
-  </programme>
-  <programme start="20261223220000 -0600" stop="20261224001300 -0600" channel="Canal.Cinecanal.(México).mx">
-    <title lang="es">Amor ciego</title>
-  </programme>
   <programme start="20261220012500 -0600" stop="20261220030000 -0600" channel="Canal.Golden.Premier.mx">
     <title lang="es">Las horas contigo</title>
   </programme>
@@ -2488,6 +2276,226 @@
   </programme>
   <programme start="20261223232800 -0600" stop="20261224010700 -0600" channel="Canal.Golden.Plus.mx">
     <title lang="es">Cero contacto</title>
+  </programme>
+  <programme start="20261220004500 -0600" stop="20261220023000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">El tren navideño de las sorpresas</title>
+  </programme>
+  <programme start="20261220023000 -0600" stop="20261220040000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Una visita de San Nicolás</title>
+  </programme>
+  <programme start="20261220040000 -0600" stop="20261220053000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">El comité de Navidad</title>
+  </programme>
+  <programme start="20261220053000 -0600" stop="20261220060000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Hollywood On Set</title>
+    <sub-title lang="es">Cómo entrenar a tu dragón 3 / Maligno / Todos lo saben</sub-title>
+    <episode-num system="onscreen">S1</episode-num>
+  </programme>
+  <programme start="20261220060000 -0600" stop="20261220062500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Hollywood on Set</title>
+    <sub-title lang="es">El regreso de Mary Poppins / La voz de la igualdad / Si la colonia hablara</sub-title>
+  </programme>
+  <programme start="20261220062500 -0600" stop="20261220065000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Hollywood on Set</title>
+    <sub-title lang="es">La Gran Muralla; LEGO Batman: la película; ¡Huye</sub-title>
+  </programme>
+  <programme start="20261220065000 -0600" stop="20261220072000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Hollywood on Set</title>
+  </programme>
+  <programme start="20261220072000 -0600" stop="20261220085000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">El duodécimo día de Navidad</title>
+  </programme>
+  <programme start="20261220085000 -0600" stop="20261220102500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">La época más colorida del año</title>
+  </programme>
+  <programme start="20261220102500 -0600" stop="20261220120000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Sorpresa de Navidad: vecinos inesperados</title>
+  </programme>
+  <programme start="20261220120000 -0600" stop="20261220133500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Una elección para Navidad</title>
+  </programme>
+  <programme start="20261220133500 -0600" stop="20261220150500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Tarjetas de Navidad</title>
+  </programme>
+  <programme start="20261220150500 -0600" stop="20261220164500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Navidad en Viena</title>
+  </programme>
+  <programme start="20261220164500 -0600" stop="20261220182500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">One Royal Holiday</title>
+  </programme>
+  <programme start="20261220182500 -0600" stop="20261220200000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Navigating Christmas</title>
+  </programme>
+  <programme start="20261220200000 -0600" stop="20261220213500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Christmas on Mistletoe Lake</title>
+  </programme>
+  <programme start="20261220213500 -0600" stop="20261220231000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Navidad en Alaska</title>
+  </programme>
+  <programme start="20261220231000 -0600" stop="20261221004500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Mrs. Miracle y la alegría de la Navidad</title>
+  </programme>
+  <programme start="20261221004500 -0600" stop="20261221022000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">El camino a la navidad</title>
+  </programme>
+  <programme start="20261221022000 -0600" stop="20261221035500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Encuentro de Navidad</title>
+  </programme>
+  <programme start="20261221035500 -0600" stop="20261221053000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Operación Navidad</title>
+  </programme>
+  <programme start="20261221053000 -0600" stop="20261221060000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Hollywood on Set</title>
+  </programme>
+  <programme start="20261221060000 -0600" stop="20261221062500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Hollywood on Set</title>
+    <sub-title lang="es">La Gran Muralla; LEGO Batman: la película; ¡Huye</sub-title>
+  </programme>
+  <programme start="20261221062500 -0600" stop="20261221065000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Hollywood on Set</title>
+    <sub-title lang="es">El regreso de Mary Poppins / La voz de la igualdad / Si la colonia hablara</sub-title>
+  </programme>
+  <programme start="20261221065000 -0600" stop="20261221072000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Hollywood on Set</title>
+  </programme>
+  <programme start="20261221072000 -0600" stop="20261221085500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Falling Like Snowflakes</title>
+  </programme>
+  <programme start="20261221085500 -0600" stop="20261221103000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Buenos días Navidad</title>
+  </programme>
+  <programme start="20261221103000 -0600" stop="20261221121000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Never Been Chris'd</title>
+  </programme>
+  <programme start="20261221121000 -0600" stop="20261221134500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Navidad bajo las estrellas</title>
+  </programme>
+  <programme start="20261221134500 -0600" stop="20261221151500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Concierto de Navidad</title>
+  </programme>
+  <programme start="20261221151500 -0600" stop="20261221165000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Navidad en Evergreen</title>
+  </programme>
+  <programme start="20261221165000 -0600" stop="20261221182500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Navidad en Evergreen: Cartas a Santa Claus</title>
+  </programme>
+  <programme start="20261221182500 -0600" stop="20261221200000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Christmas in Evergreen: Tidings of Joy</title>
+  </programme>
+  <programme start="20261221200000 -0600" stop="20261221213000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Navidad en Evergreen: Suenan las campanas</title>
+  </programme>
+  <programme start="20261221213000 -0600" stop="20261221230500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Una Navidad en Biltmore</title>
+  </programme>
+  <programme start="20261221230500 -0600" stop="20261222004500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">El novio de Navidad de mamá</title>
+  </programme>
+  <programme start="20261222004500 -0600" stop="20261222022000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Amor bajo el muérdago</title>
+  </programme>
+  <programme start="20261222022000 -0600" stop="20261222035500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Navidad en Londres</title>
+  </programme>
+  <programme start="20261222035500 -0600" stop="20261222053000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Navidad en Coyote Creek</title>
+  </programme>
+  <programme start="20261222053000 -0600" stop="20261222060000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Hollywood on Set</title>
+  </programme>
+  <programme start="20261222060000 -0600" stop="20261222063000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Hollywood on Set</title>
+    <sub-title lang="es">La Gran Muralla; LEGO Batman: la película; ¡Huye</sub-title>
+  </programme>
+  <programme start="20261222063000 -0600" stop="20261222070000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Hollywood on Set</title>
+  </programme>
+  <programme start="20261222070000 -0600" stop="20261222083000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Navidad en el Plaza</title>
+  </programme>
+  <programme start="20261222083000 -0600" stop="20261222100000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">La Navidad perfecta</title>
+  </programme>
+  <programme start="20261222100000 -0600" stop="20261222114000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Following Yonder Star</title>
+  </programme>
+  <programme start="20261222114000 -0600" stop="20261222132000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Atrapado con Papá Noel</title>
+  </programme>
+  <programme start="20261222132000 -0600" stop="20261222141000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Mistletoe Murders</title>
+    <sub-title lang="es">Don't Fear the Wreather</sub-title>
+    <episode-num system="onscreen">S3 E1</episode-num>
+  </programme>
+  <programme start="20261222141000 -0600" stop="20261222150000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Mistletoe Murders</title>
+    <sub-title lang="es">Don't Fear the Wreather - Part 2</sub-title>
+  </programme>
+  <programme start="20261222150000 -0600" stop="20261222164000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Navidad en el salón de belleza</title>
+  </programme>
+  <programme start="20261222164000 -0600" stop="20261222182000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Próxima parada: Navidad</title>
+  </programme>
+  <programme start="20261222182000 -0600" stop="20261222200000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Christmas on Call</title>
+  </programme>
+  <programme start="20261222200000 -0600" stop="20261222214000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Una Navidad para comenzar de nuevo</title>
+  </programme>
+  <programme start="20261222214000 -0600" stop="20261222232000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">A Grand Ole Opry Christmas</title>
+  </programme>
+  <programme start="20261222232000 -0600" stop="20261223010000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Un ángel para Navidad</title>
+  </programme>
+  <programme start="20261223010000 -0600" stop="20261223023500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">The Christmas Retreat</title>
+  </programme>
+  <programme start="20261223023500 -0600" stop="20261223041500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">El expreso polar</title>
+  </programme>
+  <programme start="20261223041500 -0600" stop="20261223060000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Arthur Christmas: operación regalo</title>
+  </programme>
+  <programme start="20261223060000 -0600" stop="20261223063000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Hollywood on Set</title>
+  </programme>
+  <programme start="20261223063000 -0600" stop="20261223070000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Hollywood on Set</title>
+  </programme>
+  <programme start="20261223070000 -0600" stop="20261223083500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Navigating Christmas</title>
+  </programme>
+  <programme start="20261223083500 -0600" stop="20261223101000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Christmas on Mistletoe Lake</title>
+  </programme>
+  <programme start="20261223101000 -0600" stop="20261223114500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Vacaciones Navideñas</title>
+  </programme>
+  <programme start="20261223114500 -0600" stop="20261223133000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">El tren navideño de las sorpresas</title>
+  </programme>
+  <programme start="20261223133000 -0600" stop="20261223150500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Una Navidad atemporal</title>
+  </programme>
+  <programme start="20261223150500 -0600" stop="20261223164500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Tres hermanos y un bebé</title>
+  </programme>
+  <programme start="20261223164500 -0600" stop="20261223182000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Three Wiser Men and a Boy</title>
+  </programme>
+  <programme start="20261223182000 -0600" stop="20261223200000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Three Wisest Men</title>
+  </programme>
+  <programme start="20261223200000 -0600" stop="20261223213500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">El desfile navideño</title>
+  </programme>
+  <programme start="20261223213500 -0600" stop="20261223231000 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">Los novios de las Navidades pasadas</title>
+  </programme>
+  <programme start="20261223231000 -0600" stop="20261224004500 -0600" channel="Canal.Studio.Universal.(México).mx">
+    <title lang="es">¿Dónde estás, Navidad?</title>
   </programme>
   <programme start="20261220001100 -0600" stop="20261220022300 -0600" channel="Canal.Star.Channel.(México).mx">
     <title lang="es">Free Guy: Tomando el Control</title>
@@ -5720,6 +5728,137 @@
   </programme>
   <programme start="20261222162800 -0600" stop="20261222180500 -0600" channel="Canal.Golden.(Costa.Rica).cr">
     <title lang="es">Los Picapiedra</title>
+  </programme>
+  <programme start="20261220013300 -0600" stop="20261220031200 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">The Kid</title>
+  </programme>
+  <programme start="20261220031200 -0600" stop="20261220042000 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Henry y Klauss Maestros de la Magia</title>
+  </programme>
+  <programme start="20261220042000 -0600" stop="20261220060000 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Al mejor postor</title>
+  </programme>
+  <programme start="20261220060000 -0600" stop="20261220084400 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Jamás Besada</title>
+  </programme>
+  <programme start="20261220084400 -0600" stop="20261220123900 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Corazón Valiente</title>
+  </programme>
+  <programme start="20261220123900 -0600" stop="20261220151900 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Bajo la misma estrella</title>
+  </programme>
+  <programme start="20261220151900 -0600" stop="20261220181200 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Un Viaje de Diez Metros</title>
+  </programme>
+  <programme start="20261220181200 -0600" stop="20261220205900 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Talentos Ocultos</title>
+    <desc lang="es">Katherine G. Johnson (Taraji P. Henson), Dorothy Vaughan (Octavia Spencer) y Mary Jackson (Janelle Monáe) son tres chicas brillantes de color que trabajan en una importante misión para la NASA – lanzar al primer hombre al espacio – para recobrar la confianza de la nación en la carrera espacial contra los soviéticos.</desc>
+    <credits>
+      <director>Theodore Melfi</director>
+      <actor>Taraji P. Henson</actor>
+      <actor>Octavia Spencer</actor>
+      <actor>Janelle Monáe</actor>
+      <actor>Kevin Costner</actor>
+      <actor>Kirsten Dunst</actor>
+      <actor>Jim Parsons</actor>
+      <producer>Donna Gigliotti</producer>
+      <producer>Peter Chernin</producer>
+      <composer>Hans Zimmer</composer>
+      <composer>Pharrell Williams</composer>
+    </credits>
+    <date>2017</date>
+    <category lang="es">Drama</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/talentos_ocultos.jpg" />
+    <rating system="MX">
+      <value>PG</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220205900 -0600" stop="20261220225500 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Un equipo milagroso</title>
+  </programme>
+  <programme start="20261220225500 -0600" stop="20261221004600 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Por fin adolescente</title>
+  </programme>
+  <programme start="20261221004600 -0600" stop="20261221022800 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Huracán La lucha interna</title>
+  </programme>
+  <programme start="20261221022800 -0600" stop="20261221041100 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">La Playa</title>
+  </programme>
+  <programme start="20261221041100 -0600" stop="20261221060000 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Across the River and Into the Trees</title>
+  </programme>
+  <programme start="20261221060000 -0600" stop="20261221080000 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Henry y Klauss Maestros de la Magia</title>
+  </programme>
+  <programme start="20261221080000 -0600" stop="20261221095000 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Sin rodeos</title>
+  </programme>
+  <programme start="20261221095000 -0600" stop="20261221121300 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">High Strung Free Dance</title>
+  </programme>
+  <programme start="20261221121300 -0600" stop="20261221143800 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Más Allá de la Montaña</title>
+    <desc lang="es">Atrincherados tras un trágico accidente aéreo, dos desconocidos deben forjar una conexión para sobrevivir a los elementos extremos de una remota montaña cubierta de nieve. Cuando se dan cuenta que la ayuda no vendrá, se ven forzados a un peligroso viaje a través de cientos de kilómetros de desierto de nieve, ayudándose entre si para soportar y descubrir la fuerza que ellos nunca habían visto.</desc>
+    <credits>
+      <director>Hany Abu-Assad</director>
+      <actor>Idris Elba</actor>
+      <actor>Kate Winslet</actor>
+      <producer>Peter Chernin</producer>
+      <producer>Dylan Clark</producer>
+    </credits>
+    <date>2017</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/la_montana_entre_nosotros.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>6.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221143800 -0600" stop="20261221164200 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Las vacaciones de la familia Johnson</title>
+  </programme>
+  <programme start="20261221164200 -0600" stop="20261221190400 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Volando alto</title>
+  </programme>
+  <programme start="20261221190400 -0600" stop="20261221210000 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Un equipo milagroso</title>
+  </programme>
+  <programme start="20261221210000 -0600" stop="20261221233100 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">La favorita</title>
+  </programme>
+  <programme start="20261221233100 -0600" stop="20261222013200 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Martha Marcy May Marlene</title>
+  </programme>
+  <programme start="20261222013200 -0600" stop="20261222031100 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">The Kid</title>
+  </programme>
+  <programme start="20261222031100 -0600" stop="20261222060000 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">La gran aventura de los Lunnis y el libro mágico</title>
+  </programme>
+  <programme start="20261222060000 -0600" stop="20261222090300 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Sólo se vive una vez</title>
+  </programme>
+  <programme start="20261222090300 -0600" stop="20261222115300 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Terremoto 8.5</title>
+  </programme>
+  <programme start="20261222115300 -0600" stop="20261222140500 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Nueve Meses</title>
+  </programme>
+  <programme start="20261222140500 -0600" stop="20261222161100 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">Los expedientes secretos X quiero creer</title>
+  </programme>
+  <programme start="20261222161100 -0600" stop="20261222183700 -0600" channel="Canal.Cinecanal.(Costa.Rica).cr">
+    <title lang="es">La increíble vida de Walter Mitty</title>
   </programme>
   <programme start="20261220001500 -0600" stop="20261220020100 -0600" channel="Canal.HBO.(Costa.Rica).cr">
     <title lang="es">El Final de la Calle Oak</title>
@@ -22868,142 +23007,6 @@
     <title>Serie A: Atalanta v Napoli</title>
     <desc>Maurizio Sarri's Atalanta, unbeaten in five Serie A games, host a Napoli side with one league win in four, as pressure grows on Massimiliano Allegri.</desc>
   </programme>
-  <programme start="20261219003000 +0000" stop="20261219030000 +0000" channel="beINSPORTS1.fr">
-    <title>Football américain : NFL</title>
-    <desc>Los Angeles Chargers v San Francisco 49ersDiffusion d'un match de la NFL (National Football League).</desc>
-  </programme>
-  <programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="beINSPORTS1.fr">
-    <title>A point</title>
-    <desc>Champion olympique en 2021 à Tokyo, puis en 2024 à Paris avec l'équipe de France, Earvin N'Gapeth est une figure marquante du volley-ball français, et du sport français au sens large. Pensionnaire du Tours Volley-Ball depuis cette saison, le natif de Saint-Raphaël fait l'objet de ce documentaire qui retrace sa carrière.</desc>
-  </programme>
-  <programme start="20261219040000 +0000" stop="20261219043000 +0000" channel="beINSPORTS1.fr">
-    <title>This is Paris</title>
-    <desc>This is Paris.</desc>
-  </programme>
-  <programme start="20261219043000 +0000" stop="20261219044500 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261219044500 +0000" stop="20261219050000 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261219050000 +0000" stop="20261219070000 +0000" channel="beINSPORTS1.fr">
-    <title>Football : Süper Lig</title>
-    <desc>Kasimpasa v FenerbahçeRetransmission d'un match du championnat de Turquie de football, appelé Süper Lig.</desc>
-  </programme>
-  <programme start="20261219070000 +0000" stop="20261219090000 +0000" channel="beINSPORTS1.fr">
-    <title>Football : Coupe de France</title>
-    <desc>Nice v ToulouseCourses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditionnels, festivals, langue bretonne : pour tout savoir sur les événements culturels bretons.</desc>
-  </programme>
-  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="beINSPORTS1.fr">
-    <title>beIN Zap</title>
-    <desc>beIN Zap.</desc>
-  </programme>
-  <programme start="20261219093000 +0000" stop="20261219094500 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261219094500 +0000" stop="20261219114500 +0000" channel="beINSPORTS1.fr">
-    <title>Basket-ball : Euroligue masculine</title>
-    <desc>Baskonia Vitoria v Paris BasketballA suivre des matchs de la prestigieuse EuroLigue de basket-ball, officiellement appelée EuroLeague.</desc>
-  </programme>
-  <programme start="20261219114500 +0000" stop="20261219123000 +0000" channel="beINSPORTS1.fr">
-    <title>NBA Extra</title>
-    <desc>NBA Extra.</desc>
-  </programme>
-  <programme start="20261219123000 +0000" stop="20261219124500 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261219124500 +0000" stop="20261219130000 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261219130000 +0000" stop="20261219133000 +0000" channel="beINSPORTS1.fr">
-    <title>Salon VIP</title>
-    <desc>Salon VIP.</desc>
-  </programme>
-  <programme start="20261219133000 +0000" stop="20261219140000 +0000" channel="beINSPORTS1.fr">
-    <title>This is Paris</title>
-    <desc>This is Paris.</desc>
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="beINSPORTS1.fr">
-    <title>Avant-match : Coupe de France</title>
-    <desc>Avant-match : Coupe de France.</desc>
-  </programme>
-  <programme start="20261219143000 +0000" stop="20261219163000 +0000" channel="beINSPORTS1.fr">
-    <title>Football : Coupe de France</title>
-    <desc>MultiplexCourses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditionnels, festivals, langue bretonne : pour tout savoir sur les événements culturels bretons.</desc>
-  </programme>
-  <programme start="20261219163000 +0000" stop="20261219164500 +0000" channel="beINSPORTS1.fr">
-    <title>Après-match : Coupe de France</title>
-    <desc>Après-match : Coupe de France.</desc>
-  </programme>
-  <programme start="20261219164500 +0000" stop="20261219170000 +0000" channel="beINSPORTS1.fr">
-    <title>Avant-match : Coupe de France</title>
-    <desc>Avant-match : Coupe de France.</desc>
-  </programme>
-  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="beINSPORTS1.fr">
-    <title>Football : Coupe de France</title>
-    <desc>MultiplexCourses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditionnels, festivals, langue bretonne : pour tout savoir sur les événements culturels bretons.</desc>
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219191500 +0000" channel="beINSPORTS1.fr">
-    <title>Après-match : Coupe de France</title>
-    <desc>Après-match : Coupe de France.</desc>
-  </programme>
-  <programme start="20261219191500 +0000" stop="20261219200000 +0000" channel="beINSPORTS1.fr">
-    <title>Avant-match : Coupe de France</title>
-    <desc>Avant-match : Coupe de France.</desc>
-  </programme>
-  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="beINSPORTS1.fr">
-    <title>Football : Coupe de France</title>
-    <desc>St-Pierre de Milizac v Paris-SGLe club le plus titré de l'histoire de la Coupe de France, le Paris-SG fait son entrée en lice pour ces 32e de finale. Malgré la blessure de certains cadres, les Parisiens du jeune Senny Mayulu sont logiquement favoris d'un duel face à l'un des petits poucets, St-Pierre de Milizac.</desc>
-  </programme>
-  <programme start="20261219220000 +0000" stop="20261219223000 +0000" channel="beINSPORTS1.fr">
-    <title>Après-match : Coupe de France</title>
-    <desc>Après-match : Coupe de France.</desc>
-  </programme>
-  <programme start="20261219223000 +0000" stop="20261219224500 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>NBAÇa se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261219224500 +0000" stop="20261219231000 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>NBAÇa se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261219231000 +0000" stop="20261220014500 +0000" channel="beINSPORTS1.fr">
-    <title>Basket-ball : NBA</title>
-    <desc>Charlotte Hornets v Portland Trail BlazersDiffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
-  </programme>
-  <programme start="20261220014500 +0000" stop="20261220020000 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>NBAÇa se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="beINSPORTS1.fr">
-    <title>Salon VIP</title>
-    <desc>Salon VIP.</desc>
-  </programme>
-  <programme start="20261220023000 +0000" stop="20261220043000 +0000" channel="beINSPORTS1.fr">
-    <title>Football : Coupe de France</title>
-    <desc>Pontarlier v Saint-EtienneLeader de Ligue 2 au soir de la 14e journée, Saint-Etienne se déplace à Pontarlier pour le compte des 32e de finale de la Coupe de France. Si les Verts de Maxime Bernauer sont favoris de ce duel déséquilibré, ils devront se méfier car la coupe offre toujours son lot de surprises.</desc>
-  </programme>
-  <programme start="20261220043000 +0000" stop="20261220044500 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261220044500 +0000" stop="20261220050000 +0000" channel="beINSPORTS1.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261220050000 +0000" stop="20261220070000 +0000" channel="beINSPORTS1.fr">
-    <title>Football : Coupe de France</title>
-    <desc>Nice v ToulouseCourses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditionnels, festivals, langue bretonne : pour tout savoir sur les événements culturels bretons.</desc>
-  </programme>
-  <programme start="20261220070000 +0000" stop="20261220090000 +0000" channel="beINSPORTS1.fr">
-    <title>Football : Coupe de France</title>
-    <desc>St-Pierre de Milizac v Paris-SGLe club le plus titré de l'histoire de la Coupe de France, le Paris-SG fait son entrée en lice pour ces 32e de finale. Malgré la blessure de certains cadres, les Parisiens du jeune Senny Mayulu sont logiquement favoris d'un duel face à l'un des petits poucets, St-Pierre de Milizac.</desc>
-  </programme>
   <programme start="20261220090000 +0000" stop="20261220093000 +0000" channel="beINSPORTS1.fr">
     <title>This is Paris</title>
     <desc>This is Paris.</desc>
@@ -23212,137 +23215,109 @@
     <title>Football : Bundesliga</title>
     <desc>Leipzig v Borussia DortmundLe RB Leipzig (5e) reçoit le leader, le Borussia Dortmund, à la Red Bull Arena, pour le compte de la 14e journée de Bundesliga, dans un choc entre la meilleure attaque du championnat et la défense la plus hermétique. Redoutables à domicile, les hommes de Martin Demichelis vont-ils parvenir à faire chuter le leader ?</desc>
   </programme>
-  <programme start="20261219020000 +0000" stop="20261219040000 +0000" channel="beINSPORTS2.fr">
-    <title>Football : Coupe de la Ligue anglaise</title>
-    <desc>Liverpool v BournemouthCe quart de finale de la Coupe de la Ligue anglaise propose une affiche alléchante entre Liverpool et Bournemouth. Avec un Florian Wirtz retrouvé, les Reds partent favoris même si face à eux se dresse une équipe qui ne cesse de surprendre les fans de football.</desc>
-  </programme>
-  <programme start="20261219040000 +0000" stop="20261219043000 +0000" channel="beINSPORTS2.fr">
-    <title>Gardien ou rien du tout</title>
-    <desc>Plongée au coeur d'un monde à part : celui de gardien de but. Un documentaire réalisé avec Luca Zidane, Benjamin Lecomte, Elie Baup, Djibril Cissé et Nicolas Douchez.</desc>
-  </programme>
-  <programme start="20261219043000 +0000" stop="20261219050000 +0000" channel="beINSPORTS2.fr">
-    <title>Sport 50</title>
-    <desc>Nicolas et Julia, deux athlètes engagés, ont parcouru près de 1000 kilomètres entre Paris et Chamonix, à raison de 50 kilomètres par jour pendant 20 jours. Leur objectif : aller à la rencontre de clubs sportifs, d'associations, d'élus locaux et d'experts afin de comprendre concrètement comment le changement climatique impacte la pratique du sport et comment les acteurs du secteur s'adaptent au quotidien.</desc>
-  </programme>
-  <programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="beINSPORTS2.fr">
-    <title>This is Paris</title>
-    <desc>This is Paris.</desc>
-  </programme>
-  <programme start="20261219053000 +0000" stop="20261219073000 +0000" channel="beINSPORTS2.fr">
-    <title>Football : Coupe de France</title>
-    <desc>Pontarlier v Saint-EtienneLeader de Ligue 2 au soir de la 14e journée, Saint-Etienne se déplace à Pontarlier pour le compte des 32e de finale de la Coupe de France. Si les Verts de Maxime Bernauer sont favoris de ce duel déséquilibré, ils devront se méfier car la coupe offre toujours son lot de surprises.</desc>
-  </programme>
-  <programme start="20261219073000 +0000" stop="20261219074500 +0000" channel="beINSPORTS2.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261219074500 +0000" stop="20261219080000 +0000" channel="beINSPORTS2.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="beINSPORTS2.fr">
-    <title>beIN STORY</title>
-    <desc>Golfs municipaux (1re partie)beIN STORY.</desc>
-  </programme>
-  <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="beINSPORTS2.fr">
-    <title>Foot fauteuil électrique : Championnat de France Division 1</title>
-    <desc>Lyon v VaucressonUne immersion dans les compétitions nationales de foot-fauteuil, mettant en lumière les performances des équipes engagées, les enjeux sportifs, et les histoires des joueurs.</desc>
-  </programme>
-  <programme start="20261219100000 +0000" stop="20261219101500 +0000" channel="beINSPORTS2.fr">
-    <title>BeUnited Bergerac</title>
-    <desc>BeUnited Bergerac.</desc>
-  </programme>
-  <programme start="20261219101500 +0000" stop="20261219111500 +0000" channel="beINSPORTS2.fr">
-    <title>Tous en jeu</title>
-    <desc>Tous en jeu.</desc>
-  </programme>
-  <programme start="20261219111500 +0000" stop="20261219114500 +0000" channel="beINSPORTS2.fr">
+  <programme start="20261222143000 +0000" stop="20261222150000 +0000" channel="beINSPORTS1.fr">
     <title>Salon VIP</title>
     <desc>Salon VIP.</desc>
   </programme>
-  <programme start="20261219114500 +0000" stop="20261219120000 +0000" channel="beINSPORTS2.fr">
+  <programme start="20261222150000 +0000" stop="20261222151500 +0000" channel="beINSPORTS1.fr">
     <title>Ça se passe sur beIN SPORTS</title>
     <desc>Ça se passe sur beIN SPORTS.</desc>
   </programme>
-  <programme start="20261219120000 +0000" stop="20261219140000 +0000" channel="beINSPORTS2.fr">
-    <title>Football : Bundesliga</title>
-    <desc>Bayern Munich v Werder BrêmeSuivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne.</desc>
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="beINSPORTS2.fr">
-    <title>Europe Arena</title>
-    <desc>Europe Arena.</desc>
-  </programme>
-  <programme start="20261219143000 +0000" stop="20261219163000 +0000" channel="beINSPORTS2.fr">
-    <title>Football : Bundesliga</title>
-    <desc>MultiplexSuivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne.</desc>
-  </programme>
-  <programme start="20261219163000 +0000" stop="20261219164500 +0000" channel="beINSPORTS2.fr">
-    <title>Europe Arena</title>
-    <desc>Europe Arena.</desc>
-  </programme>
-  <programme start="20261219164500 +0000" stop="20261219170000 +0000" channel="beINSPORTS2.fr">
+  <programme start="20261222151500 +0000" stop="20261222153000 +0000" channel="beINSPORTS1.fr">
     <title>Ça se passe sur beIN SPORTS</title>
     <desc>Ça se passe sur beIN SPORTS.</desc>
   </programme>
-  <programme start="20261219170000 +0000" stop="20261219173000 +0000" channel="beINSPORTS2.fr">
-    <title>Europe Arena</title>
-    <desc>Europe Arena.</desc>
-  </programme>
-  <programme start="20261219173000 +0000" stop="20261219193000 +0000" channel="beINSPORTS2.fr">
-    <title>Football : Bundesliga</title>
-    <desc>Leipzig v Borussia DortmundSuivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne.</desc>
-  </programme>
-  <programme start="20261219193000 +0000" stop="20261219194500 +0000" channel="beINSPORTS2.fr">
-    <title>Europe Arena</title>
-    <desc>Europe Arena.</desc>
-  </programme>
-  <programme start="20261219194500 +0000" stop="20261219214500 +0000" channel="beINSPORTS2.fr">
-    <title>Football : Bundesliga</title>
-    <desc>Bayer Leverkusen v Eintracht FrancfortSuivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne.</desc>
-  </programme>
-  <programme start="20261219214500 +0000" stop="20261219220000 +0000" channel="beINSPORTS2.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="beINSPORTS2.fr">
+  <programme start="20261222153000 +0000" stop="20261222173000 +0000" channel="beINSPORTS1.fr">
     <title>Football : Coupe de France</title>
     <desc>Nice v ToulouseCourses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditionnels, festivals, langue bretonne : pour tout savoir sur les événements culturels bretons.</desc>
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="beINSPORTS2.fr">
-    <title>Football : Süper Lig</title>
-    <desc>Kasimpasa v FenerbahçeRetransmission d'un match du championnat de Turquie de football, appelé Süper Lig.</desc>
+  <programme start="20261222173000 +0000" stop="20261222190000 +0000" channel="beINSPORTS1.fr">
+    <title>Handball : Euro féminin</title>
+    <desc>La finale de l'Euro féminin de handball 2026 se déroule à la Spodek Arena de Katowice, en Pologne. Les Norvégiennes sont les tenantes du titre.</desc>
   </programme>
-  <programme start="20261220020000 +0000" stop="20261220043000 +0000" channel="beINSPORTS2.fr">
-    <title>Football américain : NFL</title>
-    <desc>Los Angeles Chargers v San Francisco 49ersDiffusion d'un match de la NFL (National Football League).</desc>
-  </programme>
-  <programme start="20261220043000 +0000" stop="20261220044500 +0000" channel="beINSPORTS2.fr">
+  <programme start="20261222190000 +0000" stop="20261222191500 +0000" channel="beINSPORTS1.fr">
     <title>Ça se passe sur beIN SPORTS</title>
     <desc>Ça se passe sur beIN SPORTS.</desc>
   </programme>
-  <programme start="20261220044500 +0000" stop="20261220050000 +0000" channel="beINSPORTS2.fr">
+  <programme start="20261222191500 +0000" stop="20261222193000 +0000" channel="beINSPORTS1.fr">
+    <title>Handball : avant-match</title>
+    <desc>Handball : avant-match.</desc>
+  </programme>
+  <programme start="20261222193000 +0000" stop="20261222211500 +0000" channel="beINSPORTS1.fr">
+    <title>Handball : Daikin StarLigue</title>
+    <desc>Nantes v LimogesA la lutte pour la première place avec l'ogre parisien, les Nantais reçoivent leurs homologues limougeauds. Une rencontre qui s'annonce équilibrée puisque Limoges occupe pour le moment une place dans le haut du classement. Mais les Nantais comptent sur Noam Leopold pour faire la différence.</desc>
+  </programme>
+  <programme start="20261222211500 +0000" stop="20261222214500 +0000" channel="beINSPORTS1.fr">
+    <title>Le Coach</title>
+    <desc>Best of Noël 2026Le Coach.</desc>
+  </programme>
+  <programme start="20261222214500 +0000" stop="20261222220000 +0000" channel="beINSPORTS1.fr">
     <title>Ça se passe sur beIN SPORTS</title>
     <desc>Ça se passe sur beIN SPORTS.</desc>
   </programme>
-  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="beINSPORTS2.fr">
-    <title>Passion sous pression</title>
-    <desc>Ils sont souvent critiqués mais sont ils sont nombreux en France. Qui sont les arbitres amateurs ou internationaux, qui sont avant tout des passionnés du jeu et du sport ?</desc>
+  <programme start="20261222220000 +0000" stop="20261222224500 +0000" channel="beINSPORTS1.fr">
+    <title>NFL Extra</title>
+    <desc>NFL Extra.</desc>
   </programme>
-  <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="beINSPORTS2.fr">
-    <title>This is Paris</title>
-    <desc>This is Paris.</desc>
+  <programme start="20261222224500 +0000" stop="20261222234500 +0000" channel="beINSPORTS1.fr">
+    <title>beIN STORY</title>
+    <desc>Golfs municipaux (2e partie)beIN STORY.</desc>
   </programme>
-  <programme start="20261220063000 +0000" stop="20261220064500 +0000" channel="beINSPORTS2.fr">
+  <programme start="20261222234500 +0000" stop="20261223000000 +0000" channel="beINSPORTS1.fr">
     <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
+    <desc>NBAÇa se passe sur beIN SPORTS.</desc>
   </programme>
-  <programme start="20261220064500 +0000" stop="20261220070000 +0000" channel="beINSPORTS2.fr">
+  <programme start="20261223000000 +0000" stop="20261223001500 +0000" channel="beINSPORTS1.fr">
     <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
+    <desc>NBAÇa se passe sur beIN SPORTS.</desc>
   </programme>
-  <programme start="20261220070000 +0000" stop="20261220090000 +0000" channel="beINSPORTS2.fr">
-    <title>Football : Bundesliga</title>
-    <desc>Bayern Munich v Werder BrêmeSuivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne.</desc>
+  <programme start="20261223001500 +0000" stop="20261223011000 +0000" channel="beINSPORTS1.fr">
+    <title>NBA Extra</title>
+    <desc>NBA Extra.</desc>
+  </programme>
+  <programme start="20261223011000 +0000" stop="20261223034000 +0000" channel="beINSPORTS1.fr">
+    <title>Basket-ball : NBA</title>
+    <desc>Oklahoma City Thunder v Detroit PistonsDiffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
+  </programme>
+  <programme start="20261223034000 +0000" stop="20261223061500 +0000" channel="beINSPORTS1.fr">
+    <title>Basket-ball : NBA</title>
+    <desc>Golden State Warriors v Dallas MavericksDiffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
+  </programme>
+  <programme start="20261223061500 +0000" stop="20261223070000 +0000" channel="beINSPORTS1.fr">
+    <title>NFL Extra</title>
+    <desc>NFL Extra.</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="beINSPORTS1.fr">
+    <title>beIN Zap</title>
+    <desc>beIN Zap.</desc>
+  </programme>
+  <programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="beINSPORTS1.fr">
+    <title>Sport 50</title>
+    <desc>Nicolas et Julia, deux athlètes engagés, ont parcouru près de 1000 kilomètres entre Paris et Chamonix, à raison de 50 kilomètres par jour pendant 20 jours. Leur objectif : aller à la rencontre de clubs sportifs, d'associations, d'élus locaux et d'experts afin de comprendre concrètement comment le changement climatique impacte la pratique du sport et comment les acteurs du secteur s'adaptent au quotidien.</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223081500 +0000" channel="beINSPORTS1.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>NBAÇa se passe sur beIN SPORTS.</desc>
+  </programme>
+  <programme start="20261223081500 +0000" stop="20261223100000 +0000" channel="beINSPORTS1.fr">
+    <title>Basket-ball : NBA</title>
+    <desc>Oklahoma City Thunder v Detroit PistonsDiffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223114500 +0000" channel="beINSPORTS1.fr">
+    <title>Basket-ball : NBA</title>
+    <desc>Golden State Warriors v Dallas MavericksDiffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
+  </programme>
+  <programme start="20261223114500 +0000" stop="20261223123000 +0000" channel="beINSPORTS1.fr">
+    <title>NBA Extra</title>
+    <desc>NBA Extra.</desc>
+  </programme>
+  <programme start="20261223123000 +0000" stop="20261223143000 +0000" channel="beINSPORTS1.fr">
+    <title>Football : Coupe de France</title>
+    <desc>Nice v ToulouseCourses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditionnels, festivals, langue bretonne : pour tout savoir sur les événements culturels bretons.</desc>
+  </programme>
+  <programme start="20261223143000 +0000" stop="20261223150000 +0000" channel="beINSPORTS1.fr">
+    <title>Le Coach</title>
+    <desc>Best of Noël 2026Le Coach.</desc>
   </programme>
   <programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="beINSPORTS2.fr">
     <title>Foot fauteuil électrique : Championnat de France Division 1</title>
@@ -23520,16 +23495,72 @@
     <title>Football américain : NFL</title>
     <desc>Kansas City Chiefs v New England PatriotsDiffusion d'un match de la NFL (National Football League).</desc>
   </programme>
-  <programme start="20261222123000 +0000" stop="20261222124500 +0000" channel="beINSPORTS2.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
-  </programme>
-  <programme start="20261222124500 +0000" stop="20261222130000 +0000" channel="beINSPORTS2.fr">
-    <title>Ça se passe sur beIN SPORTS</title>
-    <desc>Ça se passe sur beIN SPORTS.</desc>
+  <programme start="20261222123000 +0000" stop="20261222130000 +0000" channel="beINSPORTS2.fr">
+    <title>Le Coach</title>
+    <desc>Best of Noël 2026Le Coach.</desc>
   </programme>
   <programme start="20261222130000 +0000" stop="20261222150000 +0000" channel="beINSPORTS2.fr">
     <title>Football : Championnat du Portugal</title>
     <desc>Rio Ave v Benfica LisbonneC'est un duel déséquilibré sur le papier qu'offre cette rencontre de la 15e journée entre Rio Ave et Benfica. A la lutte pour ne pas descendre, Rio Ave reçoit une équipe en pleine forme, seconde du classement, avec un Clément Lenglet qui excelle ces dernières semaines.</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222170000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Championnat du Portugal</title>
+    <desc>Famalicao v FC PortoRetransmission d'un match du Championnat du Portugal de football. Fondée en 1934, il s'agit de la plus haute compétition de football du Portugal.</desc>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222173000 +0000" channel="beINSPORTS2.fr">
+    <title>This is Paris</title>
+    <desc>This is Paris.</desc>
+  </programme>
+  <programme start="20261222173000 +0000" stop="20261222174500 +0000" channel="beINSPORTS2.fr">
+    <title>Ça se passe sur beIN SPORTS</title>
+    <desc>Ça se passe sur beIN SPORTS.</desc>
+  </programme>
+  <programme start="20261222174500 +0000" stop="20261222184500 +0000" channel="beINSPORTS2.fr">
+    <title>A point</title>
+    <desc>Vanessa Le Moigne reçoit Blandine L'Hirondel. La médecin et championne d'ultra-trail se livre sans filtre sur son sacre historique à l'UTMB 2026 et son équilibre de vie hors norme.</desc>
+  </programme>
+  <programme start="20261222184500 +0000" stop="20261222190000 +0000" channel="beINSPORTS2.fr">
+    <title>Basket-ball : avant-match</title>
+    <desc>Basket-ball : avant-match.</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222210000 +0000" channel="beINSPORTS2.fr">
+    <title>Basket-ball : Euroligue masculine</title>
+    <desc>ASVEL Lyon-Villeurbanne v BarceloneA suivre des matchs de la prestigieuse EuroLigue de basket-ball, officiellement appelée EuroLeague.</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222230000 +0000" channel="beINSPORTS2.fr">
+    <title>Basket-ball : Euroligue masculine</title>
+    <desc>Besiktas v FenerbahçeA suivre des matchs de la prestigieuse EuroLigue de basket-ball, officiellement appelée EuroLeague.</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223010000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Coupe de France</title>
+    <desc>Lens v ReipertswillerTenant du titre, Lens vit une saison délicate avec déjà trois entraîneurs qui se sont succédé sur le banc. Mais ce 32e de finale de Coupe de France face à Reipertswiller, pensionnaire de Régional 1, devraient permettre à Florian Thauvin et consorts de prendre un bon bol d'air.</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223030000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Coupe de France</title>
+    <desc>Pontarlier v Saint-EtienneLeader de Ligue 2 au soir de la 14e journée, Saint-Etienne se déplace à Pontarlier pour le compte des 32e de finale de la Coupe de France. Si les Verts de Maxime Bernauer sont favoris de ce duel déséquilibré, ils devront se méfier car la coupe offre toujours son lot de surprises.</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223050000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Süper Lig</title>
+    <desc>Kasimpasa v FenerbahçeRetransmission d'un match du championnat de Turquie de football, appelé Süper Lig.</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223070000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Coupe de France</title>
+    <desc>Paris FC v SochauxCourses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditionnels, festivals, langue bretonne : pour tout savoir sur les événements culturels bretons.</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223090000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Coupe de France</title>
+    <desc>Nice v ToulouseCourses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditionnels, festivals, langue bretonne : pour tout savoir sur les événements culturels bretons.</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223110000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Coupe de France</title>
+    <desc>St-Pierre de Milizac v Paris-SGLe club le plus titré de l'histoire de la Coupe de France, le Paris-SG fait son entrée en lice pour ces 32e de finale. Malgré la blessure de certains cadres, les Parisiens du jeune Senny Mayulu sont logiquement favoris d'un duel face à l'un des petits poucets, St-Pierre de Milizac.</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223130000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Coupe de France</title>
+    <desc>Lyon v NancyL'une des affiches de ces 32e de finale de Coupe de France oppose Lyon à Nancy. Favoris de cette rencontre, les coéquipiers de Moussa Niakhaté débutent cette épopée par un duel face à un pensionnaire de Ligue 2, plutôt en forme avec sa deuxième place au classement.</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223150000 +0000" channel="beINSPORTS2.fr">
+    <title>Football : Coupe de France</title>
+    <desc>Castanet v MarseilleCourses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditionnels, festivals, langue bretonne : pour tout savoir sur les événements culturels bretons.</desc>
   </programme>
 </tv>
