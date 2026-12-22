@@ -48,6 +48,9 @@ http://go.iptvhn.net:25461/7243/72432023/1349
 #EXTINF:-1 tvg-id="Canal.History.2.(Costa.Rica).cr" tvg-name="HISTORY 2" tvg-logo="https://i.ibb.co/pvwr6D6C/H2more2history.webp" group-title="Culturales" tvg-group="Culturales",HISTORY 2
 http://redworld.pro:8880/marcos6@72639/81266785849/318619
 
+#EXTINF:-1 tvg-id="" tvg-name="ANTENA 3 HD" tvg-logo="" group-title="Entretenimiento" tvg-group="Entretenimiento",ANTENA 3 HD
+https://main.gotencloud.xyz:8443/LEg9GDPYDsfC/zmGVCf9XqFmr/5801
+
 #EXTINF:-1 tvg-id="Telemundo (KTMD) Houston, TX HD.us" tvg-name="TELEMUNDO HOUSTON" tvg-logo="https://i.ibb.co/8gqrJVGB/KTMD-2012.jpg" group-title="Entretenimiento" tvg-group="Entretenimiento",TELEMUNDO HOUSTON
 http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/1035972.m3u8
 
