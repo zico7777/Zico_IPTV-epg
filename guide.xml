@@ -122,7 +122,7 @@
     <display-name>CINECANAL</display-name>
     <icon src="https://i.ibb.co/8WZ4rPz/Cinecanal-HD-April-2010-1.jpg" />
   </channel>
-  <channel id="Canal.Star.Channel.(México).mx">
+  <channel id="Canal.Star.Channel.(Costa.Rica).cr">
     <display-name>STAR CHANNEL</display-name>
   </channel>
   <channel id="Canal.Cinemax.(Costa.Rica).cr">
@@ -2382,833 +2382,6 @@
   </programme>
   <programme start="20261223231000 -0600" stop="20261224004500 -0600" channel="Canal.Studio.Universal.(México).mx">
     <title lang="es">¿Dónde estás, Navidad?</title>
-  </programme>
-  <programme start="20261220001100 -0600" stop="20261220022300 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Free Guy: Tomando el Control</title>
-    <desc lang="es">Guy (Ryan Reynolds) es un cajero de banco que descubre que en realidad es un jugador de segundo plano en un videojuego de mundo abierto. Guy decide convertirse en el héroe de su propia historia, una que él mismo reescribe. Ahora, en un mundo donde no hay límites, está decidido a ser el tipo que salve su mundo a su manera, antes de que sea demasiado tarde.</desc>
-    <credits>
-      <director>Shawn Levy</director>
-      <actor>Ryan Reynolds</actor>
-      <actor>Jodie Comer</actor>
-      <actor>Joe Keery</actor>
-      <actor>Lil Rel Howery</actor>
-      <actor>Utkarsh Ambudkar</actor>
-      <actor>Taika Waititi</actor>
-      <actor>Camille Kostek</actor>
-      <producer>Ryan Reynolds</producer>
-      <producer>Shawn Levy</producer>
-      <composer>Christophe Beck</composer>
-    </credits>
-    <date>2021</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventura</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/free_guy_tomando_el_control.jpg" />
-    <rating system="MX">
-      <value>PG-13</value>
-    </rating>
-    <star-rating system="MX">
-      <value>7.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220022300 -0600" stop="20261220035400 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">La cacería</title>
-  </programme>
-  <programme start="20261220035400 -0600" stop="20261220044000 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">Resurrection</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220044000 -0600" stop="20261220052300 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">Reckoning</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220052300 -0600" stop="20261220070000 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">I, Witness</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220070000 -0600" stop="20261220074900 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">Resurrection</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220074900 -0600" stop="20261220083800 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">Reckoning</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220083800 -0600" stop="20261220092600 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">Private Eye Caramba</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220092600 -0600" stop="20261220102600 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">I, Witness</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220102600 -0600" stop="20261220123000 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">The Photograph</title>
-  </programme>
-  <programme start="20261220123000 -0600" stop="20261220144400 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">¿Por Qué Él?</title>
-    <desc lang="es">Laird Mayhew (James Franco) invita a la familia de su novia a pasar unas vacaciones en su casa. Cuando Ned (Bryan Cranston) el padre de Stephanie (Zoey Deutch) y su madre Barb (Megan Mullally) llegan a su residencia, se dan cuenta que el novio de su hija es un tipo con malos modales y se llevan una mala impresión de él. A pesar de no ser del agrado de sus padres Laird decide proponerle a Stephanie pero cuando su padre se entera que él está interesado en casarse con su hija este tratará de evitar que su hija contraiga matrimonio con Mayhew.</desc>
-    <credits>
-      <director>John Hamburg</director>
-      <actor>James Franco</actor>
-      <actor>Bryan Cranston</actor>
-      <actor>Zoey Deutch</actor>
-      <actor>Megan Mullally</actor>
-      <actor>Griffin Gluck</actor>
-      <actor>Keegan-Michael Key</actor>
-      <producer>Stuart Cornfeld</producer>
-      <producer>Ben Stiller</producer>
-      <composer>John Hamburg</composer>
-    </credits>
-    <date>2016</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/por_que_el.jpg" />
-    <rating system="MX">
-      <value>R</value>
-    </rating>
-    <star-rating system="MX">
-      <value>7.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220144400 -0600" stop="20261220165400 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Una noche en el museo</title>
-  </programme>
-  <programme start="20261220165400 -0600" stop="20261220190200 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Una noche en el museo 2</title>
-  </programme>
-  <programme start="20261220190200 -0600" stop="20261220205700 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Una noche en el museo 3: El secreto de la tumba</title>
-  </programme>
-  <programme start="20261220205700 -0600" stop="20261220212800 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">Especial de Noche de Brujas XX</sub-title>
-    <episode-num system="onscreen">S21 E4</episode-num>
-  </programme>
-  <programme start="20261220212800 -0600" stop="20261220220000 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">El pleito antes de Navidad</sub-title>
-    <episode-num system="onscreen">S22 E8</episode-num>
-  </programme>
-  <programme start="20261220220000 -0600" stop="20261221000100 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">The Greatest Showman</title>
-    <desc lang="es">Inspirado por la imaginación de P. T. Barnum (Hugh Jackman), El Gran Showman es un musical original que celebra el nacimiento del espectáculo y cuenta la historia de un visionario que surgió de la nada para crear un espectáculo que se convirtió en una sensación mundial.</desc>
-    <credits>
-      <director>Michael Gracey</director>
-      <actor>Hugh Jackman</actor>
-      <actor>Zac Efron</actor>
-      <actor>Rebecca Ferguson</actor>
-      <actor>Zendaya</actor>
-      <actor>Paul Sparks</actor>
-      <actor>Diahann Carroll</actor>
-      <actor>Michelle Williams</actor>
-      <producer>Hugh Jackman</producer>
-      <producer>Laurence Mark</producer>
-      <composer>Pasek &amp; Paul</composer>
-    </credits>
-    <date>2017</date>
-    <category lang="es">Biografía</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Musical</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/el_gran_showman.jpg" />
-    <rating system="MX">
-      <value>PG</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261221000100 -0600" stop="20261221025200 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">The Martian: Misión rescate</title>
-  </programme>
-  <programme start="20261221025200 -0600" stop="20261221043300 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Al mejor postor</title>
-  </programme>
-  <programme start="20261221043300 -0600" stop="20261221051600 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">Hong Kong Hustle</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261221051600 -0600" stop="20261221070000 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Henry y Klauss: Maestros de la Magia</title>
-  </programme>
-  <programme start="20261221070000 -0600" stop="20261221085000 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">The Wrong Stuff</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261221085000 -0600" stop="20261221112300 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Alerta roja</title>
-  </programme>
-  <programme start="20261221112300 -0600" stop="20261221134800 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">El exótico Hotel Marigold</title>
-  </programme>
-  <programme start="20261221134800 -0600" stop="20261221155400 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Un espía y medio</title>
-  </programme>
-  <programme start="20261221155400 -0600" stop="20261221185000 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">El último duelo</title>
-  </programme>
-  <programme start="20261221185000 -0600" stop="20261221205200 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">El Día Que La Tierra Se Detuvo</title>
-  </programme>
-  <programme start="20261221205200 -0600" stop="20261221212200 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">El diablo no usa nada</sub-title>
-    <episode-num system="onscreen">S21 E5</episode-num>
-  </programme>
-  <programme start="20261221212200 -0600" stop="20261221215900 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">Donnie, el Gordo</sub-title>
-    <episode-num system="onscreen">S22 E9</episode-num>
-  </programme>
-  <programme start="20261221215900 -0600" stop="20261222001100 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Free Guy: Tomando el Control</title>
-    <desc lang="es">Guy (Ryan Reynolds) es un cajero de banco que descubre que en realidad es un jugador de segundo plano en un videojuego de mundo abierto. Guy decide convertirse en el héroe de su propia historia, una que él mismo reescribe. Ahora, en un mundo donde no hay límites, está decidido a ser el tipo que salve su mundo a su manera, antes de que sea demasiado tarde.</desc>
-    <credits>
-      <director>Shawn Levy</director>
-      <actor>Ryan Reynolds</actor>
-      <actor>Jodie Comer</actor>
-      <actor>Joe Keery</actor>
-      <actor>Lil Rel Howery</actor>
-      <actor>Utkarsh Ambudkar</actor>
-      <actor>Taika Waititi</actor>
-      <actor>Camille Kostek</actor>
-      <producer>Ryan Reynolds</producer>
-      <producer>Shawn Levy</producer>
-      <composer>Christophe Beck</composer>
-    </credits>
-    <date>2021</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventura</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/free_guy_tomando_el_control.jpg" />
-    <rating system="MX">
-      <value>PG-13</value>
-    </rating>
-    <star-rating system="MX">
-      <value>7.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261222001100 -0600" stop="20261222020000 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">La cacería</title>
-  </programme>
-  <programme start="20261222020000 -0600" stop="20261222041200 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Prueba de fuego</title>
-  </programme>
-  <programme start="20261222041200 -0600" stop="20261222045800 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">The Wrong Stuff</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261222045800 -0600" stop="20261222054400 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">At Close Range</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261222054400 -0600" stop="20261222070000 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">Habeas Corpse</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261222070000 -0600" stop="20261222074900 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">At Close Range</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261222074900 -0600" stop="20261222083900 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">Habeas Corpse</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261222083900 -0600" stop="20261222092600 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">The Wrong Stuff</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261222092600 -0600" stop="20261222103000 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">Hong Kong Hustle</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261222103000 -0600" stop="20261222122600 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Reefa</title>
-  </programme>
-  <programme start="20261222122600 -0600" stop="20261222143800 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Un Día Muy Especial</title>
-  </programme>
-  <programme start="20261222143800 -0600" stop="20261222165800 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Un buen año</title>
-  </programme>
-  <programme start="20261222165800 -0600" stop="20261222185800 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Pequeña Miss Sunshine</title>
-  </programme>
-  <programme start="20261222185800 -0600" stop="20261222205900 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">The Greatest Showman</title>
-    <desc lang="es">Inspirado por la imaginación de P. T. Barnum (Hugh Jackman), El Gran Showman es un musical original que celebra el nacimiento del espectáculo y cuenta la historia de un visionario que surgió de la nada para crear un espectáculo que se convirtió en una sensación mundial.</desc>
-    <credits>
-      <director>Michael Gracey</director>
-      <actor>Hugh Jackman</actor>
-      <actor>Zac Efron</actor>
-      <actor>Rebecca Ferguson</actor>
-      <actor>Zendaya</actor>
-      <actor>Paul Sparks</actor>
-      <actor>Diahann Carroll</actor>
-      <actor>Michelle Williams</actor>
-      <producer>Hugh Jackman</producer>
-      <producer>Laurence Mark</producer>
-      <composer>Pasek &amp; Paul</composer>
-    </credits>
-    <date>2017</date>
-    <category lang="es">Biografía</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Musical</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/el_gran_showman.jpg" />
-    <rating system="MX">
-      <value>PG</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261222205900 -0600" stop="20261222212900 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">Bromas y legumbres</sub-title>
-    <episode-num system="onscreen">S21 E6</episode-num>
-  </programme>
-  <programme start="20261222212900 -0600" stop="20261222220000 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">Mamás que quisiera olvidar</sub-title>
-    <episode-num system="onscreen">S22 E10</episode-num>
-  </programme>
-  <programme start="20261222220000 -0600" stop="20261223001000 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">¿Por Qué Él?</title>
-    <desc lang="es">Laird Mayhew (James Franco) invita a la familia de su novia a pasar unas vacaciones en su casa. Cuando Ned (Bryan Cranston) el padre de Stephanie (Zoey Deutch) y su madre Barb (Megan Mullally) llegan a su residencia, se dan cuenta que el novio de su hija es un tipo con malos modales y se llevan una mala impresión de él. A pesar de no ser del agrado de sus padres Laird decide proponerle a Stephanie pero cuando su padre se entera que él está interesado en casarse con su hija este tratará de evitar que su hija contraiga matrimonio con Mayhew.</desc>
-    <credits>
-      <director>John Hamburg</director>
-      <actor>James Franco</actor>
-      <actor>Bryan Cranston</actor>
-      <actor>Zoey Deutch</actor>
-      <actor>Megan Mullally</actor>
-      <actor>Griffin Gluck</actor>
-      <actor>Keegan-Michael Key</actor>
-      <producer>Stuart Cornfeld</producer>
-      <producer>Ben Stiller</producer>
-      <composer>John Hamburg</composer>
-    </credits>
-    <date>2016</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/por_que_el.jpg" />
-    <rating system="MX">
-      <value>R</value>
-    </rating>
-    <star-rating system="MX">
-      <value>7.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261223001000 -0600" stop="20261223020200 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Algo azul</title>
-  </programme>
-  <programme start="20261223020200 -0600" stop="20261223034300 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Al mejor postor</title>
-  </programme>
-  <programme start="20261223034300 -0600" stop="20261223042700 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">Durmiente</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <episode-num system="onscreen">S7 E20</episode-num>
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261223042700 -0600" stop="20261223051300 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">Volando alto</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <episode-num system="onscreen">S7 E21</episode-num>
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261223051300 -0600" stop="20261223070000 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Algo azul</title>
-  </programme>
-  <programme start="20261223070000 -0600" stop="20261223075400 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">Durmiente</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <episode-num system="onscreen">S7 E20</episode-num>
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261223075400 -0600" stop="20261223095400 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Castle</title>
-    <sub-title lang="es">Volando alto</sub-title>
-    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
-    <credits>
-      <actor>Nathan Fillion</actor>
-      <actor>Stana Katic</actor>
-      <actor>Susan Sullivan</actor>
-      <actor>Molly Quinn</actor>
-      <actor>Jon Huertas</actor>
-      <actor>Tamala Jones</actor>
-      <writer>Andrew W. Marlowe</writer>
-    </credits>
-    <date>2009</date>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
-    <episode-num system="onscreen">S7 E21</episode-num>
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261223095400 -0600" stop="20261223121300 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Un buen año</title>
-  </programme>
-  <programme start="20261223121300 -0600" stop="20261223144500 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">El exótico Hotel Marigold</title>
-  </programme>
-  <programme start="20261223144500 -0600" stop="20261223164400 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">The Greatest Showman</title>
-    <desc lang="es">Inspirado por la imaginación de P. T. Barnum (Hugh Jackman), El Gran Showman es un musical original que celebra el nacimiento del espectáculo y cuenta la historia de un visionario que surgió de la nada para crear un espectáculo que se convirtió en una sensación mundial.</desc>
-    <credits>
-      <director>Michael Gracey</director>
-      <actor>Hugh Jackman</actor>
-      <actor>Zac Efron</actor>
-      <actor>Rebecca Ferguson</actor>
-      <actor>Zendaya</actor>
-      <actor>Paul Sparks</actor>
-      <actor>Diahann Carroll</actor>
-      <actor>Michelle Williams</actor>
-      <producer>Hugh Jackman</producer>
-      <producer>Laurence Mark</producer>
-      <composer>Pasek &amp; Paul</composer>
-    </credits>
-    <date>2017</date>
-    <category lang="es">Biografía</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Musical</category>
-    <category lang="es">Película</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/el_gran_showman.jpg" />
-    <rating system="MX">
-      <value>PG</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-  <programme start="20261223164400 -0600" stop="20261223171400 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">Granjeros y brujas</sub-title>
-    <episode-num system="onscreen">S21 E7</episode-num>
-  </programme>
-  <programme start="20261223171400 -0600" stop="20261223174700 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">El clóset de Moe</sub-title>
-    <episode-num system="onscreen">S22 E11</episode-num>
-  </programme>
-  <programme start="20261223174700 -0600" stop="20261223195500 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Una noche en el museo</title>
-  </programme>
-  <programme start="20261223195500 -0600" stop="20261223215900 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Una noche en el museo 2</title>
-  </programme>
-  <programme start="20261223215900 -0600" stop="20261223235500 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">Una noche en el museo 3: El secreto de la tumba</title>
-  </programme>
-  <programme start="20261223235500 -0600" stop="20261224025400 -0600" channel="Canal.Star.Channel.(México).mx">
-    <title lang="es">El último duelo</title>
   </programme>
   <programme start="20261220003500 -0600" stop="20261220022700 -0600" channel="Canal.Warner.TV.(Costa.Rica).cr">
     <title lang="es">La Monja 2</title>
@@ -7018,6 +6191,676 @@
   </programme>
   <programme start="20261222172800 -0600" stop="20261222190600 -0600" channel="Canal.Cinemax.(Costa.Rica).cr">
     <title lang="es">Una Navidad para escribir y amar</title>
+  </programme>
+  <programme start="20261220015500 -0600" stop="20261220032100 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">La cacería</title>
+  </programme>
+  <programme start="20261220032100 -0600" stop="20261220040400 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Resurrection</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220040400 -0600" stop="20261220044700 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Reckoning</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220044700 -0600" stop="20261220060000 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">I, Witness</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220060000 -0600" stop="20261220064200 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Resurrection</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220064200 -0600" stop="20261220072600 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Reckoning</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220072600 -0600" stop="20261220082700 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Private Eye Caramba</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220082700 -0600" stop="20261220104100 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">La fotografía</title>
+  </programme>
+  <programme start="20261220104100 -0600" stop="20261220130600 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">¿Por Qué Él?</title>
+    <desc lang="es">Laird Mayhew (James Franco) invita a la familia de su novia a pasar unas vacaciones en su casa. Cuando Ned (Bryan Cranston) el padre de Stephanie (Zoey Deutch) y su madre Barb (Megan Mullally) llegan a su residencia, se dan cuenta que el novio de su hija es un tipo con malos modales y se llevan una mala impresión de él. A pesar de no ser del agrado de sus padres Laird decide proponerle a Stephanie pero cuando su padre se entera que él está interesado en casarse con su hija este tratará de evitar que su hija contraiga matrimonio con Mayhew.</desc>
+    <credits>
+      <director>John Hamburg</director>
+      <actor>James Franco</actor>
+      <actor>Bryan Cranston</actor>
+      <actor>Zoey Deutch</actor>
+      <actor>Megan Mullally</actor>
+      <actor>Griffin Gluck</actor>
+      <actor>Keegan-Michael Key</actor>
+      <producer>Stuart Cornfeld</producer>
+      <producer>Ben Stiller</producer>
+      <composer>John Hamburg</composer>
+    </credits>
+    <date>2016</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/por_que_el.jpg" />
+    <rating system="MX">
+      <value>R</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220130600 -0600" stop="20261220152600 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Una noche en el museo</title>
+  </programme>
+  <programme start="20261220152600 -0600" stop="20261220175000 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Una noche en el museo 2</title>
+  </programme>
+  <programme start="20261220175000 -0600" stop="20261220195600 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Una Noche en el Museo 3: El Secreto de la Tumba</title>
+    <desc lang="es">Cuando los poderes mágicos de la tabla de Ahkmenrah empiezan a morir, Larry Daley (Ben Stiller) busca alrededor del globo en una épica tarea para salvar la magia antes que desaparezca para siempre.</desc>
+    <credits>
+      <director>Shawn Levy</director>
+      <actor>Ben Stiller</actor>
+      <actor>Robin Williams</actor>
+      <actor>Rebel Wilson</actor>
+      <actor>Ben Kingsley</actor>
+      <actor>Dan Stevens</actor>
+      <actor>Owen Wilson</actor>
+      <producer>Shawn Levy</producer>
+      <producer>Chris Columbus</producer>
+      <composer>Alan Silvestri</composer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Aventura</category>
+    <category lang="es">Familia</category>
+    <category lang="es">Comedia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/una_noche_en_el_museo_3_el_secreto_de_la_tumba.jpg" />
+    <rating system="MX">
+      <value>PG</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220195600 -0600" stop="20261220202900 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Los Simpson</title>
+    <sub-title lang="es">La Casita del Horror XX</sub-title>
+    <desc lang="es">Los Simpson son una familia de la clase media que viven en Sprinfield donde Homero, Bart, Lisa y Maggie viven sus aventuras recreando parodias de la cultura, sociedad y televisión americana.</desc>
+    <date>1989</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Caricatura</category>
+    <category lang="es">Programa</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/los_simpson.png" />
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220202900 -0600" stop="20261220210000 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Los Simpson</title>
+    <sub-title lang="es">El pleito antes de Navidad</sub-title>
+    <desc lang="es">Los Simpson son una familia de la clase media que viven en Sprinfield donde Homero, Bart, Lisa y Maggie viven sus aventuras recreando parodias de la cultura, sociedad y televisión americana.</desc>
+    <date>1989</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Caricatura</category>
+    <category lang="es">Programa</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/los_simpson.png" />
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220210000 -0600" stop="20261220231100 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">El Gran Showman</title>
+    <desc lang="es">Inspirado por la imaginación de P. T. Barnum (Hugh Jackman), El Gran Showman es un musical original que celebra el nacimiento del espectáculo y cuenta la historia de un visionario que surgió de la nada para crear un espectáculo que se convirtió en una sensación mundial.</desc>
+    <credits>
+      <director>Michael Gracey</director>
+      <actor>Hugh Jackman</actor>
+      <actor>Zac Efron</actor>
+      <actor>Rebecca Ferguson</actor>
+      <actor>Zendaya</actor>
+      <actor>Paul Sparks</actor>
+      <actor>Diahann Carroll</actor>
+      <actor>Michelle Williams</actor>
+      <producer>Hugh Jackman</producer>
+      <producer>Laurence Mark</producer>
+      <composer>Pasek &amp; Paul</composer>
+    </credits>
+    <date>2017</date>
+    <category lang="es">Biografía</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Musical</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/el_gran_showman.jpg" />
+    <rating system="MX">
+      <value>PG</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220231100 -0600" stop="20261221022000 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">The Martian Misión rescate</title>
+  </programme>
+  <programme start="20261221022000 -0600" stop="20261221035600 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Al mejor postor</title>
+  </programme>
+  <programme start="20261221035600 -0600" stop="20261221043900 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Hong Kong Hustle</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221043900 -0600" stop="20261221060000 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">I, Witness</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221060000 -0600" stop="20261221065100 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">The Wrong Stuff</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221065100 -0600" stop="20261221074300 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Hong Kong Hustle</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221074300 -0600" stop="20261221091700 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Reckoning</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221091700 -0600" stop="20261221120000 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">El exótico Hotel Marigold</title>
+  </programme>
+  <programme start="20261221120000 -0600" stop="20261221142100 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Un espía y medio</title>
+  </programme>
+  <programme start="20261221142100 -0600" stop="20261221173600 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">El último duelo</title>
+  </programme>
+  <programme start="20261221173600 -0600" stop="20261221195500 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">El Día Que La Tierra Se Detuvo</title>
+  </programme>
+  <programme start="20261221195500 -0600" stop="20261221202800 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Los Simpson</title>
+    <sub-title lang="es">El diablo no usa nada</sub-title>
+    <desc lang="es">Los Simpson son una familia de la clase media que viven en Sprinfield donde Homero, Bart, Lisa y Maggie viven sus aventuras recreando parodias de la cultura, sociedad y televisión americana.</desc>
+    <date>1989</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Caricatura</category>
+    <category lang="es">Programa</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/los_simpson.png" />
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221202800 -0600" stop="20261221210100 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Los Simpson</title>
+    <sub-title lang="es">Donnie, el Gordo</sub-title>
+    <desc lang="es">Los Simpson son una familia de la clase media que viven en Sprinfield donde Homero, Bart, Lisa y Maggie viven sus aventuras recreando parodias de la cultura, sociedad y televisión americana.</desc>
+    <date>1989</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Caricatura</category>
+    <category lang="es">Programa</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/los_simpson.png" />
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221210100 -0600" stop="20261221232800 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Free Guy: Tomando el Control</title>
+    <desc lang="es">Guy (Ryan Reynolds) es un cajero de banco que descubre que en realidad es un jugador de segundo plano en un videojuego de mundo abierto. Guy decide convertirse en el héroe de su propia historia, una que él mismo reescribe. Ahora, en un mundo donde no hay límites, está decidido a ser el tipo que salve su mundo a su manera, antes de que sea demasiado tarde.</desc>
+    <credits>
+      <director>Shawn Levy</director>
+      <actor>Ryan Reynolds</actor>
+      <actor>Jodie Comer</actor>
+      <actor>Joe Keery</actor>
+      <actor>Lil Rel Howery</actor>
+      <actor>Utkarsh Ambudkar</actor>
+      <actor>Taika Waititi</actor>
+      <actor>Camille Kostek</actor>
+      <producer>Ryan Reynolds</producer>
+      <producer>Shawn Levy</producer>
+      <composer>Christophe Beck</composer>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/free_guy_tomando_el_control.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221232800 -0600" stop="20261222012000 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">La cacería</title>
+  </programme>
+  <programme start="20261222012000 -0600" stop="20261222032500 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Prueba de fuego</title>
+  </programme>
+  <programme start="20261222032500 -0600" stop="20261222040800 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">The Wrong Stuff</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261222040800 -0600" stop="20261222045100 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">At Close Range</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261222045100 -0600" stop="20261222060000 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Habeas Corpse</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261222060000 -0600" stop="20261222064200 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">At Close Range</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261222064200 -0600" stop="20261222072600 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Habeas Corpse</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261222072600 -0600" stop="20261222083700 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">The Wrong Stuff</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261222083700 -0600" stop="20261222104400 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Reefa el artista</title>
+  </programme>
+  <programme start="20261222104400 -0600" stop="20261222130800 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Un Día Muy Especial</title>
+  </programme>
+  <programme start="20261222130800 -0600" stop="20261222153700 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Un buen año</title>
+  </programme>
+  <programme start="20261222153700 -0600" stop="20261222174600 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">Pequeña Miss Sunshine</title>
+  </programme>
+  <programme start="20261222174600 -0600" stop="20261222195900 -0600" channel="Canal.Star.Channel.(Costa.Rica).cr">
+    <title lang="es">El Gran Showman</title>
+    <desc lang="es">Inspirado por la imaginación de P. T. Barnum (Hugh Jackman), El Gran Showman es un musical original que celebra el nacimiento del espectáculo y cuenta la historia de un visionario que surgió de la nada para crear un espectáculo que se convirtió en una sensación mundial.</desc>
+    <credits>
+      <director>Michael Gracey</director>
+      <actor>Hugh Jackman</actor>
+      <actor>Zac Efron</actor>
+      <actor>Rebecca Ferguson</actor>
+      <actor>Zendaya</actor>
+      <actor>Paul Sparks</actor>
+      <actor>Diahann Carroll</actor>
+      <actor>Michelle Williams</actor>
+      <producer>Hugh Jackman</producer>
+      <producer>Laurence Mark</producer>
+      <composer>Pasek &amp; Paul</composer>
+    </credits>
+    <date>2017</date>
+    <category lang="es">Biografía</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Musical</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/el_gran_showman.jpg" />
+    <rating system="MX">
+      <value>PG</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
   </programme>
   <programme start="20261220001000 -0600" stop="20261220010000 -0600" channel="Canal.Universal.TV.(Costa.Rica).cr">
     <title lang="es">Maratón La ley y el orden UVE</title>
