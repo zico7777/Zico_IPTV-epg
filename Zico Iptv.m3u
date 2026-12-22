@@ -36,6 +36,9 @@ http://redworld.pro:8880/marcos6@72639/81266785849/318620
 #EXTINF:-1 tvg-id="NatGeoWild.us" tvg-name="NAT GEO WILD" tvg-logo="https://i.ibb.co/My4tQXPX/Nat-Geo-Wild.jpg" group-title="Culturales" tvg-group="Culturales",NAT GEO WILD
 http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/1036027.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="NG WILD HD ESPAÑA" tvg-logo="https://i.ibb.co/My4tQXPX/Nat-Geo-Wild.jpg" group-title="Culturales" tvg-group="Culturales",NG WILD HD ESPAÑA
+https://main.gotencloud.xyz:8443/LEg9GDPYDsfC/zmGVCf9XqFmr/5877
+
 #EXTINF:-1 tvg-id="Love Nature" tvg-name="LOVE NATURE" tvg-logo="" group-title="Culturales" tvg-group="Culturales",LOVE NATURE
 http://181.65.207.37:8050/play/a0l1/index.m3u8
 
@@ -68,6 +71,9 @@ http://tv.supercabletv.com:25461/live/55874103/55874103/67.m3u8
 
 #EXTINF:-1 tvg-id="Food Network" tvg-name="FOOD NETWORK" tvg-logo="https://i.ibb.co/M5K5qqmc/Food-Net-Logo.jpg" group-title="Entretenimiento" tvg-group="Entretenimiento",FOOD NETWORK
 http://latinostream.xyz/live/USm9Dmft32/AwfRDr5VeB/769804.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="CANAL COCINA" tvg-logo="" group-title="Entretenimiento" tvg-group="Entretenimiento",CANAL COCINA
+https://main.gotencloud.xyz:8443/LEg9GDPYDsfC/zmGVCf9XqFmr/5841
 
 #EXTINF:-1 tvg-id="Canal.Elgourmet.(Costa.Rica).cr" tvg-name="EL GOURMET" tvg-logo="https://i.ibb.co/gF9szFdc/Elgourmet-23.jpg" group-title="Entretenimiento" tvg-group="Entretenimiento",EL GOURMET
 http://go.iptvhn.net:25461/7243/72432023/2354
