@@ -106,7 +106,7 @@ http://tv.supercabletv.com:25461/live/55874103/55874103/52.m3u8
 http://go.iptvhn.net:25461/7243/72432023/1965
 
 #EXTINF:-1 tvg-id="Canal.Cinecanal.(Costa.Rica).cr" tvg-name="CINECANAL" tvg-logo="https://i.ibb.co/8WZ4rPz/Cinecanal-HD-April-2010-1.jpg" group-title="Peliculas y Series",CINECANAL
-http://go.iptvhn.net:25461/7243/72432023/1303
+http://ccf.center:8444/live/osmanybodeaguila/c84t3K2zLn/9629.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Star.Channel.(Costa.Rica).cr" tvg-name="STAR CHANNEL" tvg-logo="https://i.ibb.co/35sYy4hM/Star-Channel-2021.jpg" group-title="Peliculas y Series",STAR CHANNEL
 http://go.iptvhn.net:25461/7243/72432023/1292
@@ -145,7 +145,7 @@ http://go.iptvhn.net:25461/7243/72432023/1295
 http://go.iptvhn.net:25461/7243/72432023/1272
 
 #EXTINF:-1 tvg-id="Canal.Paramount.(Costa.Rica).cr" tvg-name="PARAMOUNT +" tvg-logo="https://i.ibb.co/PzFC0Hz6/id2-Dc-IK6-WQ-1797966723667.jpg" group-title="Peliculas y Series",PARAMOUNT +
-http://starlatino.tv:8880/live/gonzalo@2983/4yT3Mt9abarh/449493.m3u8
+http://flowzy.work:8080/live/tvenvivo51104/gDUD7MXew7fB/53939.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Multipremier.cl" tvg-name="MULTIPREMIER" tvg-logo="https://i.ibb.co/PGKq6KLD/Multipremier2012.webp" group-title="Peliculas y Series",MULTIPREMIER
 http://go.iptvhn.net:25461/7243/72432023/1299
@@ -169,10 +169,10 @@ http://go.iptvhn.net:25461/7243/72432023/3429
 http://go.iptvhn.net:25461/7243/72432023/2352
 
 #EXTINF:-1 tvg-id="FXX.us" tvg-name="FXX" tvg-logo="https://i.ibb.co/R8M8yd3/FXX.webp" group-title="Peliculas y Series",FXX
-http://lemon.catchmeifyo.com:8000/123187668/652635093/195412
+http://camps.ink:8080/live/AngelCarrillo/q2J7ARSSR3C9/465087.m3u8
 
 #EXTINF:-1 tvg-id="AMC SERIES" tvg-name="AMC SERIES" tvg-logo="https://i.ibb.co/YFJnccWq/AMCSeries.jpg" group-title="Peliculas y Series",AMC SERIES
-http://flowzy.work:8080/live/tvenvivo51104/gDUD7MXew7fB/1283.m3u8
+http://camps.ink:8080/live/AngelCarrillo/q2J7ARSSR3C9/1283..m3u8
 
 #EXTINF:-1 tvg-id="Canal.TNT.Series.(Costa.Rica).cr" tvg-name="TNT SERIES" tvg-logo="https://i.ibb.co/GQYN38Dx/TNT-Series-2025.jpg" group-title="Peliculas y Series",TNT SERIES
 http://redworld.pro:8880/marcos6@72639/81266785849/414476
