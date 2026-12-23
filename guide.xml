@@ -352,265 +352,6 @@
     <display-name>LIGA DE CAMPEONES 2 M</display-name>
     <icon src="http://imgfz.com/i/Y1ltIru.jpeg" />
   </channel>
-  <programme start="20261221010000 -0600" stop="20261221020000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol Americano</category>
-    <category lang="es">Baloncesto</category>
-    <category lang="es">Béisbol</category>
-    <category lang="es">Básquetbol</category>
-    <category lang="es">Fútbol Italiano</category>
-    <category lang="es">Major League Baseball</category>
-    <category lang="es">Fútbol Mexicano</category>
-    <category lang="es">MLB</category>
-    <category lang="es">NBA</category>
-    <category lang="es">Noticias</category>
-    <category lang="es">NFL</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">UEFA</category>
-    <category lang="es">Fútbol Español</category>
-    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
-  </programme>
-  <programme start="20261221020000 -0600" stop="20261221030000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol Americano</category>
-    <category lang="es">Baloncesto</category>
-    <category lang="es">Béisbol</category>
-    <category lang="es">Básquetbol</category>
-    <category lang="es">Fútbol Italiano</category>
-    <category lang="es">Major League Baseball</category>
-    <category lang="es">Fútbol Mexicano</category>
-    <category lang="es">MLB</category>
-    <category lang="es">NBA</category>
-    <category lang="es">Noticias</category>
-    <category lang="es">NFL</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">UEFA</category>
-    <category lang="es">Fútbol Español</category>
-    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
-  </programme>
-  <programme start="20261221030000 -0600" stop="20261221040000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol Americano</category>
-    <category lang="es">Baloncesto</category>
-    <category lang="es">Béisbol</category>
-    <category lang="es">Básquetbol</category>
-    <category lang="es">Fútbol Italiano</category>
-    <category lang="es">Major League Baseball</category>
-    <category lang="es">Fútbol Mexicano</category>
-    <category lang="es">MLB</category>
-    <category lang="es">NBA</category>
-    <category lang="es">Noticias</category>
-    <category lang="es">NFL</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">UEFA</category>
-    <category lang="es">Fútbol Español</category>
-    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
-  </programme>
-  <programme start="20261221040000 -0600" stop="20261221050000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol Americano</category>
-    <category lang="es">Baloncesto</category>
-    <category lang="es">Béisbol</category>
-    <category lang="es">Básquetbol</category>
-    <category lang="es">Fútbol Italiano</category>
-    <category lang="es">Major League Baseball</category>
-    <category lang="es">Fútbol Mexicano</category>
-    <category lang="es">MLB</category>
-    <category lang="es">NBA</category>
-    <category lang="es">Noticias</category>
-    <category lang="es">NFL</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">UEFA</category>
-    <category lang="es">Fútbol Español</category>
-    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
-  </programme>
-  <programme start="20261221050000 -0600" stop="20261221060000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol Americano</category>
-    <category lang="es">Baloncesto</category>
-    <category lang="es">Béisbol</category>
-    <category lang="es">Básquetbol</category>
-    <category lang="es">Fútbol Italiano</category>
-    <category lang="es">Major League Baseball</category>
-    <category lang="es">Fútbol Mexicano</category>
-    <category lang="es">MLB</category>
-    <category lang="es">NBA</category>
-    <category lang="es">Noticias</category>
-    <category lang="es">NFL</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">UEFA</category>
-    <category lang="es">Fútbol Español</category>
-    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
-  </programme>
-  <programme start="20261221060000 -0600" stop="20261221080000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">Buen día ESPN</title>
-  </programme>
-  <programme start="20261221080000 -0600" stop="20261221100000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">ESPN F12</title>
-  </programme>
-  <programme start="20261221100000 -0600" stop="20261221120000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">ESPN F90</title>
-  </programme>
-  <programme start="20261221120000 -0600" stop="20261221135000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">ESPN F3</title>
-  </programme>
-  <programme start="20261221135000 -0600" stop="20261221155500 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">Chelsea vs. Aston Villa</title>
-    <sub-title lang="es">Fútbol: Premier League</sub-title>
-  </programme>
-  <programme start="20261221155500 -0600" stop="20261221173000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">Equipo F</title>
-  </programme>
-  <programme start="20261221173000 -0600" stop="20261221190000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol Americano</category>
-    <category lang="es">Baloncesto</category>
-    <category lang="es">Béisbol</category>
-    <category lang="es">Básquetbol</category>
-    <category lang="es">Fútbol Italiano</category>
-    <category lang="es">Major League Baseball</category>
-    <category lang="es">Fútbol Mexicano</category>
-    <category lang="es">MLB</category>
-    <category lang="es">NBA</category>
-    <category lang="es">Noticias</category>
-    <category lang="es">NFL</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">UEFA</category>
-    <category lang="es">Fútbol Español</category>
-    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
-  </programme>
-  <programme start="20261221190000 -0600" stop="20261221200000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol Americano</category>
-    <category lang="es">Baloncesto</category>
-    <category lang="es">Béisbol</category>
-    <category lang="es">Básquetbol</category>
-    <category lang="es">Fútbol Italiano</category>
-    <category lang="es">Major League Baseball</category>
-    <category lang="es">Fútbol Mexicano</category>
-    <category lang="es">MLB</category>
-    <category lang="es">NBA</category>
-    <category lang="es">Noticias</category>
-    <category lang="es">NFL</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">UEFA</category>
-    <category lang="es">Fútbol Español</category>
-    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
-  </programme>
-  <programme start="20261221200000 -0600" stop="20261221210000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol Americano</category>
-    <category lang="es">Baloncesto</category>
-    <category lang="es">Béisbol</category>
-    <category lang="es">Básquetbol</category>
-    <category lang="es">Fútbol Italiano</category>
-    <category lang="es">Major League Baseball</category>
-    <category lang="es">Fútbol Mexicano</category>
-    <category lang="es">MLB</category>
-    <category lang="es">NBA</category>
-    <category lang="es">Noticias</category>
-    <category lang="es">NFL</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">UEFA</category>
-    <category lang="es">Fútbol Español</category>
-    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
-  </programme>
-  <programme start="20261221210000 -0600" stop="20261221220000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol Americano</category>
-    <category lang="es">Baloncesto</category>
-    <category lang="es">Béisbol</category>
-    <category lang="es">Básquetbol</category>
-    <category lang="es">Fútbol Italiano</category>
-    <category lang="es">Major League Baseball</category>
-    <category lang="es">Fútbol Mexicano</category>
-    <category lang="es">MLB</category>
-    <category lang="es">NBA</category>
-    <category lang="es">Noticias</category>
-    <category lang="es">NFL</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">UEFA</category>
-    <category lang="es">Fútbol Español</category>
-    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
-  </programme>
-  <programme start="20261221220000 -0600" stop="20261221230000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol Americano</category>
-    <category lang="es">Baloncesto</category>
-    <category lang="es">Béisbol</category>
-    <category lang="es">Básquetbol</category>
-    <category lang="es">Fútbol Italiano</category>
-    <category lang="es">Major League Baseball</category>
-    <category lang="es">Fútbol Mexicano</category>
-    <category lang="es">MLB</category>
-    <category lang="es">NBA</category>
-    <category lang="es">Noticias</category>
-    <category lang="es">NFL</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">UEFA</category>
-    <category lang="es">Fútbol Español</category>
-    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
-  </programme>
-  <programme start="20261221230000 -0600" stop="20261222000000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol Americano</category>
-    <category lang="es">Baloncesto</category>
-    <category lang="es">Béisbol</category>
-    <category lang="es">Básquetbol</category>
-    <category lang="es">Fútbol Italiano</category>
-    <category lang="es">Major League Baseball</category>
-    <category lang="es">Fútbol Mexicano</category>
-    <category lang="es">MLB</category>
-    <category lang="es">NBA</category>
-    <category lang="es">Noticias</category>
-    <category lang="es">NFL</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">UEFA</category>
-    <category lang="es">Fútbol Español</category>
-    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
-  </programme>
-  <programme start="20261222000000 -0600" stop="20261222010000 -0600" channel="Canal.ESPN.(Argentina).ar">
-    <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol Americano</category>
-    <category lang="es">Baloncesto</category>
-    <category lang="es">Béisbol</category>
-    <category lang="es">Básquetbol</category>
-    <category lang="es">Fútbol Italiano</category>
-    <category lang="es">Major League Baseball</category>
-    <category lang="es">Fútbol Mexicano</category>
-    <category lang="es">MLB</category>
-    <category lang="es">NBA</category>
-    <category lang="es">Noticias</category>
-    <category lang="es">NFL</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">UEFA</category>
-    <category lang="es">Fútbol Español</category>
-    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
-  </programme>
   <programme start="20261222010000 -0600" stop="20261222020000 -0600" channel="Canal.ESPN.(Argentina).ar">
     <title lang="es">SportsCenter</title>
     <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
@@ -1265,50 +1006,125 @@
   <programme start="20261225230000 -0600" stop="20261226030000 -0600" channel="Canal.ESPN.(Argentina).ar">
     <title lang="es">ESPN Argentina</title>
   </programme>
-  <programme start="20261221003000 -0600" stop="20261221023000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Sportia</title>
+  <programme start="20261226030000 -0600" stop="20261226062000 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">ESPN Argentina</title>
   </programme>
-  <programme start="20261221023000 -0600" stop="20261221040000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Sportia</title>
+  <programme start="20261226062000 -0600" stop="20261226082500 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">Aston Villa vs. Leeds United</title>
+    <sub-title lang="es">Fútbol: Premier League</sub-title>
   </programme>
-  <programme start="20261221040000 -0600" stop="20261221050000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Sportia</title>
+  <programme start="20261226082500 -0600" stop="20261226085000 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">SportsCenter+</title>
   </programme>
-  <programme start="20261221050000 -0600" stop="20261221060000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Sportia</title>
+  <programme start="20261226085000 -0600" stop="20261226105500 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">Everton vs. Sunderland</title>
+    <sub-title lang="es">Fútbol: Premier League</sub-title>
   </programme>
-  <programme start="20261221060000 -0600" stop="20261221080000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Sportia</title>
+  <programme start="20261226105500 -0600" stop="20261226112000 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">SportsCenter+</title>
   </programme>
-  <programme start="20261221080000 -0600" stop="20261221100000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Estudio Fútbol</title>
+  <programme start="20261226112000 -0600" stop="20261226132500 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">Hull City vs. Liverpool</title>
+    <sub-title lang="es">Fútbol: Premier League</sub-title>
   </programme>
-  <programme start="20261221100000 -0600" stop="20261221120000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Dale al medio</title>
+  <programme start="20261226132500 -0600" stop="20261226135000 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">SportsCenter</title>
+    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol Americano</category>
+    <category lang="es">Baloncesto</category>
+    <category lang="es">Béisbol</category>
+    <category lang="es">Básquetbol</category>
+    <category lang="es">Fútbol Italiano</category>
+    <category lang="es">Major League Baseball</category>
+    <category lang="es">Fútbol Mexicano</category>
+    <category lang="es">MLB</category>
+    <category lang="es">NBA</category>
+    <category lang="es">Noticias</category>
+    <category lang="es">NFL</category>
+    <category lang="es">Fútbol</category>
+    <category lang="es">UEFA</category>
+    <category lang="es">Fútbol Español</category>
+    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
   </programme>
-  <programme start="20261221120000 -0600" stop="20261221140000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Líbero</title>
+  <programme start="20261226135000 -0600" stop="20261226160000 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">Newcastle United vs. Manchester City</title>
+    <sub-title lang="es">Fútbol: Premier League</sub-title>
+    <desc lang="es">Desde el estadio St. Jame's Park, ubicado en la ciudad de Newcastle-upon-Tyne, Inglaterra, se enfrentan los equipos Newcastle United Football Club versus Manchester City Football Club.</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="es">Fútbol Europeo</category>
+    <category lang="es">Fútbol Inglés</category>
+    <icon src="https://imagenes.gatotv.com/categorias/deportes/miniatura/newcastle_united_vs_manchester_city.png" />
   </programme>
-  <programme start="20261221140000 -0600" stop="20261221160000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Sportia</title>
+  <programme start="20261226160000 -0600" stop="20261226170000 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">SportsCenter</title>
+    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol Americano</category>
+    <category lang="es">Baloncesto</category>
+    <category lang="es">Béisbol</category>
+    <category lang="es">Básquetbol</category>
+    <category lang="es">Fútbol Italiano</category>
+    <category lang="es">Major League Baseball</category>
+    <category lang="es">Fútbol Mexicano</category>
+    <category lang="es">MLB</category>
+    <category lang="es">NBA</category>
+    <category lang="es">Noticias</category>
+    <category lang="es">NFL</category>
+    <category lang="es">Fútbol</category>
+    <category lang="es">UEFA</category>
+    <category lang="es">Fútbol Español</category>
+    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
   </programme>
-  <programme start="20261221160000 -0600" stop="20261221180000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Presión alta</title>
+  <programme start="20261226170000 -0600" stop="20261226180000 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">ESPN Argentina</title>
   </programme>
-  <programme start="20261221180000 -0600" stop="20261221200000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Los Especiales de TyC Sports</title>
+  <programme start="20261226180000 -0600" stop="20261226190000 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">El Show de la CONMEBOL Sudamericana</title>
+    <sub-title lang="es">Fase de grupos: A, B, C y D</sub-title>
   </programme>
-  <programme start="20261221200000 -0600" stop="20261221210000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Sportia</title>
+  <programme start="20261226190000 -0600" stop="20261226210000 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">ESPN Argentina</title>
   </programme>
-  <programme start="20261221210000 -0600" stop="20261221230000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Los Especiales de TyC Sports</title>
+  <programme start="20261226210000 -0600" stop="20261226213000 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">F Táctico</title>
+    <sub-title lang="es">PSG bicampeón en la UCL</sub-title>
   </programme>
-  <programme start="20261221230000 -0600" stop="20261222000000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Sportia</title>
+  <programme start="20261226213000 -0600" stop="20261226220000 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">ESPN Argentina</title>
   </programme>
-  <programme start="20261222000000 -0600" stop="20261222010000 -0600" channel="Canal.TyC.Sports.ar">
-    <title lang="es">Sportia</title>
+  <programme start="20261226220000 -0600" stop="20261226225500 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">SportsCenter</title>
+    <desc lang="es">SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol Americano</category>
+    <category lang="es">Baloncesto</category>
+    <category lang="es">Béisbol</category>
+    <category lang="es">Básquetbol</category>
+    <category lang="es">Fútbol Italiano</category>
+    <category lang="es">Major League Baseball</category>
+    <category lang="es">Fútbol Mexicano</category>
+    <category lang="es">MLB</category>
+    <category lang="es">NBA</category>
+    <category lang="es">Noticias</category>
+    <category lang="es">NFL</category>
+    <category lang="es">Fútbol</category>
+    <category lang="es">UEFA</category>
+    <category lang="es">Fútbol Español</category>
+    <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
+  </programme>
+  <programme start="20261226225500 -0600" stop="20261226230000 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">El Show de la Copa Libertadores</title>
+    <sub-title lang="es">Fase de grupos: A, B, C y D</sub-title>
+    <episode-num system="onscreen">S2026</episode-num>
+  </programme>
+  <programme start="20261226230000 -0600" stop="20261226235500 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">ESPN Argentina</title>
+  </programme>
+  <programme start="20261226235500 -0600" stop="20261227005500 -0600" channel="Canal.ESPN.(Argentina).ar">
+    <title lang="es">El Show de la Copa Libertadores</title>
+    <sub-title lang="es">Fase de grupos: E, F, G y H</sub-title>
+    <episode-num system="onscreen">S2026</episode-num>
   </programme>
   <programme start="20261222010000 -0600" stop="20261222020000 -0600" channel="Canal.TyC.Sports.ar">
     <title lang="es">Sportia</title>
@@ -1456,6 +1272,75 @@
   </programme>
   <programme start="20261224180000 -0600" stop="20261224190000 -0600" channel="Canal.TyC.Sports.ar">
     <title lang="es">Hay Equipo</title>
+  </programme>
+  <programme start="20261224190000 -0600" stop="20261224200000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Los Especiales de TyC Sports</title>
+  </programme>
+  <programme start="20261224200000 -0600" stop="20261224210000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Hay Equipo</title>
+  </programme>
+  <programme start="20261224210000 -0600" stop="20261224220000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Hay Equipo</title>
+  </programme>
+  <programme start="20261224220000 -0600" stop="20261225020000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Festejos de Argentina campeón Mundial 2022</title>
+  </programme>
+  <programme start="20261225020000 -0600" stop="20261225050000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Los Especiales de TyC Sports</title>
+  </programme>
+  <programme start="20261225050000 -0600" stop="20261225080000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Los Especiales de TyC Sports</title>
+  </programme>
+  <programme start="20261225080000 -0600" stop="20261225110000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Los Especiales de TyC Sports</title>
+  </programme>
+  <programme start="20261225110000 -0600" stop="20261225140000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Los Especiales de TyC Sports</title>
+  </programme>
+  <programme start="20261225140000 -0600" stop="20261225170000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Los Especiales de TyC Sports</title>
+  </programme>
+  <programme start="20261225170000 -0600" stop="20261225200000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Los Especiales de TyC Sports</title>
+  </programme>
+  <programme start="20261225200000 -0600" stop="20261225220000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Los Especiales de TyC Sports</title>
+  </programme>
+  <programme start="20261225220000 -0600" stop="20261226000000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Barracas Central vs. Racing Club</title>
+  </programme>
+  <programme start="20261226000000 -0600" stop="20261226020000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Central Córdoba vs. Lanús</title>
+  </programme>
+  <programme start="20261226020000 -0600" stop="20261226040000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Argentinos Juniors vs. Huracán</title>
+  </programme>
+  <programme start="20261226040000 -0600" stop="20261226060000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Hay Equipo</title>
+  </programme>
+  <programme start="20261226060000 -0600" stop="20261226070000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Sportia</title>
+  </programme>
+  <programme start="20261226070000 -0600" stop="20261226082500 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">#Bonadeo</title>
+  </programme>
+  <programme start="20261226082500 -0600" stop="20261226103000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Baloncesto Argentino Liga Nacional</title>
+  </programme>
+  <programme start="20261226103000 -0600" stop="20261226120000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Tenis ATP Challenger Tour</title>
+  </programme>
+  <programme start="20261226120000 -0600" stop="20261226135500 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Sportia</title>
+  </programme>
+  <programme start="20261226135500 -0600" stop="20261226160000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Campeonato Argentino Primera Nacional</title>
+  </programme>
+  <programme start="20261226160000 -0600" stop="20261226165500 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Sportia</title>
+  </programme>
+  <programme start="20261226165500 -0600" stop="20261226190000 -0600" channel="Canal.TyC.Sports.ar">
+    <title lang="es">Fútbol Conmebol Copa Libertadores Femenina</title>
   </programme>
   <programme start="20261221015700 -0600" stop="20261221040200 -0600" channel="Canal.Golden.Premier.mx">
     <title lang="es">Máxima traición</title>
@@ -20032,51 +19917,6 @@
     <title lang="es">Productos artesanos México</title>
     <episode-num system="onscreen">E1</episode-num>
   </programme>
-  <programme start="20261221004000 -0600" stop="20261221021500 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">Las reglas están hechas para romperse</title>
-  </programme>
-  <programme start="20261221021500 -0600" stop="20261221035000 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">Esperando el amor</title>
-  </programme>
-  <programme start="20261221035000 -0600" stop="20261221042000 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">A través de mi vida</title>
-  </programme>
-  <programme start="20261221042000 -0600" stop="20261221060000 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">Una vida casi normal</title>
-  </programme>
-  <programme start="20261221060000 -0600" stop="20261221074000 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">Este pequeño amor mío</title>
-  </programme>
-  <programme start="20261221074000 -0600" stop="20261221091500 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">El juramento solemne</title>
-  </programme>
-  <programme start="20261221091500 -0600" stop="20261221110000 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">Querida Zoe</title>
-  </programme>
-  <programme start="20261221110000 -0600" stop="20261221124000 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">Jack y Jill: Pasos del amor</title>
-  </programme>
-  <programme start="20261221124000 -0600" stop="20261221142000 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">Este pequeño amor mío</title>
-  </programme>
-  <programme start="20261221142000 -0600" stop="20261221155500 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">El juramento solemne</title>
-  </programme>
-  <programme start="20261221155500 -0600" stop="20261221174000 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">Querida Zoe</title>
-  </programme>
-  <programme start="20261221174000 -0600" stop="20261221192000 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">Jack y Jill: Pasos del amor</title>
-  </programme>
-  <programme start="20261221192000 -0600" stop="20261221210000 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">Este pequeño amor mío</title>
-  </programme>
-  <programme start="20261221210000 -0600" stop="20261221225000 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">33 postcards</title>
-  </programme>
-  <programme start="20261221225000 -0600" stop="20261222004500 -0600" channel="Canal.Multipremier.cl">
-    <title lang="es">Cómo satisfacer a una mujer</title>
-  </programme>
   <programme start="20261222004500 -0600" stop="20261222021000 -0600" channel="Canal.Multipremier.cl">
     <title lang="es">Será Anunciado</title>
   </programme>
@@ -20320,6 +20160,68 @@
   </programme>
   <programme start="20261224225000 -0600" stop="20261225004500 -0600" channel="Canal.Multipremier.cl">
     <title lang="es">The Tribes of Palos Verdes</title>
+  </programme>
+  <programme start="20261225004500 -0600" stop="20261225023500 -0600" channel="Canal.Multipremier.cl">
+    <title lang="es">Todos dicen que te amo</title>
+  </programme>
+  <programme start="20261225023500 -0600" stop="20261225042000 -0600" channel="Canal.Multipremier.cl">
+    <title lang="es">Camino a la Libertad</title>
+    <desc lang="es">Tras la invasión de Polonia por los alemanes, un grupo de hombres logra escapar de los campos de concentración de la Unión Soviética localizados en Siberia para comenzar su viaje que los llevará hacia su libertad en la India.</desc>
+    <credits>
+      <director>Peter Weir</director>
+      <actor>Jim Sturgess</actor>
+      <actor>Ed Harris</actor>
+      <actor>Saoirse Ronan</actor>
+      <actor>Colin Farrell</actor>
+      <producer>Peter Weir</producer>
+      <producer>Joni Levin</producer>
+      <composer>Burkhard Dallwitz</composer>
+    </credits>
+    <date>2010</date>
+    <category lang="es">Aventura</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Historia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/camino_a_la_libertad.jpg" />
+    <country lang="es">Estados Unidos</country>
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225042000 -0600" stop="20261225060000 -0600" channel="Canal.Multipremier.cl">
+    <title lang="es">La profesora de inglés</title>
+  </programme>
+  <programme start="20261225060000 -0600" stop="20261225074000 -0600" channel="Canal.Multipremier.cl">
+    <title lang="es">Una vida casi normal</title>
+  </programme>
+  <programme start="20261225074000 -0600" stop="20261225094000 -0600" channel="Canal.Multipremier.cl">
+    <title lang="es">Ellas por ellas</title>
+  </programme>
+  <programme start="20261225094000 -0600" stop="20261225113000 -0600" channel="Canal.Multipremier.cl">
+    <title lang="es">Mientras somos jóvenes</title>
+  </programme>
+  <programme start="20261225113000 -0600" stop="20261225133000 -0600" channel="Canal.Multipremier.cl">
+    <title lang="es">El cazarrecompensas</title>
+  </programme>
+  <programme start="20261225133000 -0600" stop="20261225151000 -0600" channel="Canal.Multipremier.cl">
+    <title lang="es">Una vida casi normal</title>
+  </programme>
+  <programme start="20261225151000 -0600" stop="20261225171000 -0600" channel="Canal.Multipremier.cl">
+    <title lang="es">Ellas por ellas</title>
+  </programme>
+  <programme start="20261225171000 -0600" stop="20261225190000 -0600" channel="Canal.Multipremier.cl">
+    <title lang="es">Mientras somos jóvenes</title>
+  </programme>
+  <programme start="20261225190000 -0600" stop="20261225210000 -0600" channel="Canal.Multipremier.cl">
+    <title lang="es">El cazarrecompensas</title>
+  </programme>
+  <programme start="20261225210000 -0600" stop="20261225225500 -0600" channel="Canal.Multipremier.cl">
+    <title lang="es">Cariño, cuánto te odio</title>
+  </programme>
+  <programme start="20261225225500 -0600" stop="20261226012000 -0600" channel="Canal.Multipremier.cl">
+    <title lang="es">A su lado</title>
   </programme>
   <programme start="20261222000000 -0500" stop="20261222010000 -0500" channel="DSPORTS.(ARG).dtvsp">
     <title lang="en">Más que fútbol</title>
