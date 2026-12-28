@@ -58,7 +58,7 @@ http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/1035972.m3u8
 http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/1035881.m3u8
 
 #EXTINF:-1 tvg-name="ATRESERIES HD" tvg-logo="https://i.ibb.co/nSzwxxG/Atreseries-2020.jpg" group-title="Entretenimiento",ATRESERIES HD
-https://main.gotencloud.xyz:8443/LEg9GDPYDsfC/zmGVCf9XqFmr/9010
+https://kstv.us:8080/live/vSKCTPKZW0/309250cg/50622.m3u8
 
 #EXTINF:-1 tvg-id="Canal.A&amp;E.(Costa.Rica).cr" tvg-name="A&E" tvg-logo="https://i.ibb.co/9kKWYBY7/AE-Logo-500x281.png" group-title="Entretenimiento",A&E
 http://go.iptvhn.net:25461/7243/72432023/1345
@@ -215,6 +215,9 @@ http://livetv-plus.com:2082/live/MarceDelgado/RCMZZ/588126.m3u8
 
 #EXTINF:-1 tvg-id="TUDN.us" tvg-name="TUDN" tvg-logo="http://imgfz.com/i/9VImknQ.jpeg" group-title="Deportes",TUDN
 http://flowzy.work:8080/live/tvenvivo51104/gDUD7MXew7fB/544047.m3u8
+
+#EXTINF:-1 tvg-id="DSPORTS FIGHT" tvg-name="DSPORT FIGHT" tvg-logo="" group-title="Deportes",DSPORT FIGHT
+http://kstv.us:8080/live/vSKCTPKZW0/309250cg/50213.m3u8
 
 #EXTINF:-1 tvg-id="DSPORTS.(ARG).dtvsp" tvg-name="D SPORT 1" tvg-logo="http://imgfz.com/i/jeDZ08o.png" group-title="Deportes",D SPORT 1
 http://videoncabletv.com:80/MAGRGRMLD9W/B5994M34/1410777
