@@ -48,7 +48,7 @@ http://go.iptvhn.net:25461/7243/72432023/1349
 #EXTINF:-1 tvg-id="Canal.History.2.(Costa.Rica).cr" tvg-name="HISTORY 2" tvg-logo="https://i.ibb.co/pvwr6D6C/H2more2history.webp" group-title="Culturales",HISTORY 2
 http://redworld.pro:8880/marcos6@72639/81266785849/318619
 
-#EXTINF:-1 tvg-name="ANTENA 3 HD" tvg-logo="https://i.ibb.co/VYQDHVgj/Antena-3-2025.jpg" group-title="Entretenimiento",ANTENA 3 HD
+#EXTINF:-1 tvg-name="Antena.3.es" tvg-logo="https://i.ibb.co/VYQDHVgj/Antena-3-2025.jpg" group-title="Entretenimiento",ANTENA 3 HD
 https://main.gotencloud.xyz:8443/LEg9GDPYDsfC/zmGVCf9XqFmr/5801
 
 #EXTINF:-1 tvg-id="Telemundo (KTMD) Houston, TX HD.us" tvg-name="TELEMUNDO HOUSTON" tvg-logo="https://i.ibb.co/8gqrJVGB/KTMD-2012.jpg" group-title="Entretenimiento",TELEMUNDO HOUSTON
@@ -57,7 +57,7 @@ http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/1035972.m3u8
 #EXTINF:-1 tvg-id="Univisión Houston" tvg-name="UNIVISIÓN HOUSTON" tvg-logo="https://i.ibb.co/1fhyg7hm/KXLN-Univision-45-Houston.jpg" group-title="Entretenimiento",UNIVISIÓN HOUSTON
 http://latinostream.xyz:80/live/USm9Dmft32/AwfRDr5VeB/1035881.m3u8
 
-#EXTINF:-1 tvg-name="ATRESERIES HD" tvg-logo="https://i.ibb.co/nSzwxxG/Atreseries-2020.jpg" group-title="Entretenimiento",ATRESERIES HD
+#EXTINF:-1 tvg-name="Atreseries.es" tvg-logo="https://i.ibb.co/nSzwxxG/Atreseries-2020.jpg" group-title="Entretenimiento",ATRESERIES HD
 https://kstv.us:8080/live/vSKCTPKZW0/309250cg/50622.m3u8
 
 #EXTINF:-1 tvg-id="Canal.A&amp;E.(Costa.Rica).cr" tvg-name="A&E" tvg-logo="https://i.ibb.co/9kKWYBY7/AE-Logo-500x281.png" group-title="Entretenimiento",A&E
@@ -78,7 +78,7 @@ http://tv.supercabletv.com:25461/live/55874103/55874103/67.m3u8
 #EXTINF:-1 tvg-id="Food Network" tvg-name="FOOD NETWORK" tvg-logo="https://i.ibb.co/M5K5qqmc/Food-Net-Logo.jpg" group-title="Entretenimiento",FOOD NETWORK
 http://latinostream.xyz/live/USm9Dmft32/AwfRDr5VeB/769804.m3u8
 
-#EXTINF:-1 tvg-name="CANAL COCINA" group-title="Entretenimiento",CANAL COCINA
+#EXTINF:-1 tvg-name="Canal.Cocina.es" group-title="Entretenimiento",CANAL COCINA
 https://main.gotencloud.xyz:8443/LEg9GDPYDsfC/zmGVCf9XqFmr/5841
 
 #EXTINF:-1 tvg-id="Canal.Elgourmet.(Costa.Rica).cr" tvg-name="EL GOURMET" tvg-logo="https://i.ibb.co/gF9szFdc/Elgourmet-23.jpg" group-title="Entretenimiento",EL GOURMET
